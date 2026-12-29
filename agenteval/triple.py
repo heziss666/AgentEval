@@ -29,7 +29,17 @@ NAMES = dict(deepseek="DeepSeek V4 Pro", kimi="Kimi K3.1 Pro", qwen="Qwen Plus")
 
 
 def read(path):
-    return json.loads(path.read_text("utf8")) if path.exists() else {}
+    # Windows can deny a concurrent open briefly during the writer's os.replace.
+    # Retry only the local read. Never turn an access error into an empty run.
+    for attempt in range(5):
+        try:
+            return json.loads(path.read_text("utf8"))
+        except FileNotFoundError:
+            return {}
+        except PermissionError:
+            if attempt == 4:
+                raise
+            time.sleep(0.01 * 2**attempt)
 
 
 def write(path, data):

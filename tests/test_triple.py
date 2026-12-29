@@ -6,6 +6,28 @@ from agenteval import benchmark, scoring, triple
 from agenteval.store import Store
 
 
+def test_progress_read_retries_busy_file_without_hiding_errors(tmp_path, monkeypatch):
+    path = tmp_path / "progress.json"
+    assert triple.read(path) == {}
+    triple.write(path, {"rows": {"first": "PASS"}})
+    read_text = type(path).read_text
+    waits = []
+    monkeypatch.setattr(triple.time, "sleep", waits.append)
+
+    def busy(self, *args, **kwargs):
+        if len(waits) < 2:
+            raise PermissionError
+        return read_text(self, *args, **kwargs)
+
+    monkeypatch.setattr(type(path), "read_text", busy)
+    assert triple.read(path) == {"rows": {"first": "PASS"}}
+    assert waits == [0.01, 0.02]
+    monkeypatch.setattr(triple.time, "sleep", lambda _: None)
+    waits.clear()
+    with pytest.raises(PermissionError):
+        triple.read(path)
+
+
 def test_equal_inputs_and_private_rubric(tmp_path):
     tasks = benchmark.catalog()
     assert sum(len(scoring.criteria(tasks[k])) for k in "CHPALNEW") == 255
