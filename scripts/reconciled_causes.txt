@@ -1,0 +1,10 @@
+只覆盖部分要求|01Ok 01Oq 01Fd1 01Fk1 01Fk2 01Fq1 01Fq2 06Oq 08Ok 17Ok 21Oq 24Oq 34Oq 34Fq1 34Fq2
+把相近概念当成同一项|09Od 09Ok 09Oq 09Fq1 09Fq2 19Oq 22Oq 30Oq 48Oq
+未按生效记录或公式判断|11Fq1 11Fq2 18Fq1 18Fq2 19Fq1 19Fq2 44Fd1 44Fd2 44Fk2 44Fq2
+关键事实、编号或否定读错|06Fq1 06Fq2 08Oq 20Oq 20Pq1 20Pq2 32Oq 40Oq
+要求指定表达或额外限制|03Oq 04Od 16Pq1 29Ok 33Ok 33Oq 35Ok 41Od 41Ok
+只核字样，正文否认身份|33Fd1 33Fd2 33Fk1 33Fk2 33Fq1 33Fq2
+评价了另一个问题|13Oq 29Fq1 29Fq2
+评委代替交付计算|47Od 47Ok
+缺少对照仍断言对象不同|18Od
+原件判定边界待核实|44Ok

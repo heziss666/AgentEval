@@ -1,0 +1,70 @@
+{
+  "revision": "63da70a21cd45caaa3fb0769701fe0c1bbff58de",
+  "main_sha256": "0bfb70b360ea934972bbc66402e7565c63c24eab60d755ac2c7b8fe139c165f7",
+  "candidates": [
+    {
+      "task_id": "civil_engineers__task1",
+      "title": "土木工程 · 涵洞造价与投标比较",
+      "source_sha256": "1e73f39236ecb0700f89bf4c1dc855349ab010e5a53d1c14987b98462ec049b5",
+      "groups": 7,
+      "criteria": 25,
+      "weight": 50,
+      "inputs": {
+        "dataset/civil_engineers/task1/task_folder/Box_Culvert_Project_Specifications.txt": "58fcabb785e5c3025aa30344ec09c160affd812326db9f0a59f9d1cbc41e5353",
+        "dataset/civil_engineers/task1/task_folder/Material_Labor_Unit_Costs_2024.csv": "0bd9b77926d5f74af304e8b86830a803b827519408ac4818f27fdad56bc0a106",
+        "dataset/civil_engineers/task1/task_folder/Quantity_Takeoff_Template.csv": "6275ba9e1c6ecedea3408e8355db2c8a4bc22fd7cd67e671c6f8dd3f25ea0898",
+        "dataset/civil_engineers/task1/task_folder/Reinforcement_Schedule_Template.csv": "4db4377d85f4113fa9450ca35c28567c5f577ef216a34b82e9a0411ec582228f"
+      },
+      "external": {
+        "wsdot-24z011.pdf": {
+          "url": "https://wsdot.wa.gov/sites/default/files/2024-04/Contracts-bidtabulation%2024Z011.pdf",
+          "sha256": "6cf54199f536328fd4657a82a698c3f498342133fe1c8d0b3b7944c775b9152c"
+        },
+        "sd-rebar.pdf": {
+          "url": "https://dot.sd.gov/media/fe553ec1/Chapter7ReinforcingSteel.pdf",
+          "sha256": "ddfbe5e29562434f261e92db35eb5db99aa54f3f1a6c8806dce5de3802c7bf90"
+        }
+      }
+    },
+    {
+      "task_id": "computer_and_information_research_scientists__task2",
+      "title": "科研计算 · GPU 集群审计与预算",
+      "source_sha256": "5a0dcd44dc7b4f0a2c0181fcab4555bd33c7f01bc082bdb369ad263b03982281",
+      "groups": 10,
+      "criteria": 37,
+      "weight": 82,
+      "inputs": {
+        "dataset/computer_and_information_research_scientists/task2/task_folder/nsf_herd_cs_rd_expenditures.xlsx": "e508be754b6eddfce82bcf15c0d3d62a60d9ba86e316af2bcdb5cd6daeff87bf",
+        "dataset/computer_and_information_research_scientists/task2/task_folder/project_schedule_wbs.csv": "43cee49ca10518a566ed5d4e5ac7f981885709f266b7f02075419d27e3c3dd27",
+        "dataset/computer_and_information_research_scientists/task2/task_folder/researcher_computing_survey.db": "b868d8fae2a05f65e08b6d2ae2dcf9f1cb109daa43ba45a12301febdc9bda163",
+        "dataset/computer_and_information_research_scientists/task2/task_folder/vendor_hardware_quote.xlsx": "66b0537d3029c5dd47abd9f516443952fd55c83832b181ba4bd4642e45180951"
+      },
+      "external": {
+        "lbnl-alt.pdf": {
+          "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf",
+          "sha256": "3a2257cdf4c350356062ffd8f75e886f099b13781b0a37af5605d65d5e46c2eb"
+        }
+      }
+    },
+    {
+      "task_id": "purchasing_agents_except_wholesale_retail_and_farm_products__task3",
+      "title": "采购 · 三家供应商比价与合规审计",
+      "source_sha256": "e04856c014c2b8d5b817a7f973dbf92d171302c4669f5272eee7c3065b8f5768",
+      "groups": 11,
+      "criteria": 44,
+      "weight": 96,
+      "inputs": {
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/bid_tabulation_template.xlsx": "61eaf1019f128b0e197879939cd4fe233c353b9005dbe6a588ca2775291b04a7",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/budget_amendment_memo.txt": "5cee5a8dfd9180d61d9df97d1b9d7c3cd4e1bf4d562b1a432bdce1ffba7b099e",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/compliance_requirements.csv": "0f0e7a1a7ffc6ab9272598f127d674c738e3021d6d71a9a66e0a6f4b5a8a8010",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/purchase_requisition_PR2025_0042.csv": "ba4d7a499b3c9f3abc4653e0d35cdc38d813335cbb5c9e864f1b9292ed053f45",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/quotation_vendor_A_meridian_office.csv": "cbd9e53fafc1b5a55194ac81adf769f86a278ce16312f391308756591ed5ef4b",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/quotation_vendor_B_atlas_furnishings.csv": "a78642ce429e4c87b868a3b88986612372d9bb2ae6939be3ec8f7c5dcf2ac5d0",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/quotation_vendor_C_pinnacle_workspace.csv": "25a5b43f595a8cb28d739773686b121b5dc538bc2d8608c40090a26584a8251a",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/vendor_evaluation_template.xlsx": "027f5d237319f060199d7e01edacbe98f992298782100cb6d7bedc5517039bf2",
+        "dataset/purchasing_agents_except_wholesale_retail_and_farm_products/task3/task_folder/vendor_history.db": "efa4d31dae6af614ef2b98e25edb4eac653b95f7bf73421dfed143733d847283"
+      },
+      "external": {}
+    }
+  ]
+}

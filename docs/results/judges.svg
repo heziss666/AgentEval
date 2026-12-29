@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 334" width="1040" height="334" role="img" aria-labelledby="title desc">
+<title id="title">三位评委的判定和判断依据</title>
+<desc id="desc">横条深色部分表示判定符合参考且依据成立，浅色部分表示判定符合但依据存在问题或待核实。所有条形均从零开始。</desc>
+<rect width="1040" height="334" rx="16" fill="#f6f9fc"/>
+<g font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#162d45">
+<text x="36" y="44" font-weight="700" font-size="23">判定符合参考，依据也成立吗？</text>
+<rect x="549" y="30" width="14" height="14" rx="3" fill="#087c70"/><text x="572" y="43" font-size="16">符合且依据成立</text>
+<rect x="749" y="30" width="14" height="14" rx="3" fill="#9bbae2"/><text x="772" y="43" font-size="16">符合但依据有问题或存疑</text>
+<g fill="#51677c" font-size="16">
+<text x="36" y="91">评委</text><text x="225" y="91">占该评委全部有效判词的比例</text>
+<text x="816" y="91" text-anchor="end">符合参考</text><text x="997" y="91" text-anchor="end">符合且依据成立</text>
+</g>
+<path d="M36 106H1002 M36 273H1002" stroke="#d4dee9"/>
+<g transform="translate(0 138)" font-size="19" font-weight="600">
+<text x="36" y="6">DeepSeek V4 Pro</text>
+<rect x="225" y="-11" width="450" height="22" fill="#e4ebf2"/>
+<rect x="225" y="-11" width="418.57" height="22" fill="#9bbae2"/>
+<rect x="225" y="-11" width="388.79" height="22" fill="#087c70"/>
+<text x="816" y="6" text-anchor="end">93.0%</text>
+<text x="997" y="6" text-anchor="end" fill="#00665d">86.4%</text>
+</g>
+<g transform="translate(0 192)" font-size="19" font-weight="600">
+<text x="36" y="6">Kimi K3.1 Pro</text>
+<rect x="225" y="-11" width="450" height="22" fill="#e4ebf2"/>
+<rect x="225" y="-11" width="408.64" height="22" fill="#9bbae2"/>
+<rect x="225" y="-11" width="395.40" height="22" fill="#087c70"/>
+<text x="816" y="6" text-anchor="end">90.8%</text>
+<text x="997" y="6" text-anchor="end" fill="#00665d">87.9%</text>
+</g>
+<g transform="translate(0 246)" font-size="19" font-weight="600">
+<text x="36" y="6">Qwen Plus</text>
+<rect x="225" y="-11" width="450" height="22" fill="#e4ebf2"/>
+<rect x="225" y="-11" width="309.48" height="22" fill="#9bbae2"/>
+<rect x="225" y="-11" width="204.09" height="22" fill="#087c70"/>
+<text x="816" y="6" text-anchor="end">68.8%</text>
+<text x="997" y="6" text-anchor="end" fill="#00665d">45.4%</text>
+</g>
+<text x="36" y="309" fill="#51677c" font-size="16">17 道题抽查 109 条评分条件　 ·　 DeepSeek 和 Kimi 各 272 条判词，Qwen 269 条　 ·　 含原件和实验副本</text>
+</g></svg>

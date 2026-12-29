@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>五维验证 · 第一阶段 · 双轮结果</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding:18px}body{margin:0;background:#f4f6f4;color:#163244;font:16px/1.75 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1050px;margin:auto;padding:36px 18px 64px}header{margin-bottom:20px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,38px);line-height:1.4;margin:6px 0 10px}h2{font-size:22px;margin:30px 0 10px}h3{font-size:18px;margin:3px 0 8px}p+p{margin-top:9px}a,summary{color:#09675b;text-underline-offset:4px}summary{cursor:pointer;font-weight:600}summary:hover{text-decoration:underline}small,.sm{font-size:14px;color:#526a75}.tag{color:#056a5d;font-size:14px;letter-spacing:1.2px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card,section,article{border:1px solid #dce4e1;border-radius:14px;background:white;padding:19px 22px;min-width:0}section,article{margin-top:14px}.big{font-size:33px;line-height:1.55;margin-bottom:7px;font-weight:700}.big small{font-weight:400;margin-left:8px}.chips{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:10px 0 14px}.chips i{height:10px;border-radius:2px;background:#148271}.chips .fail{background:#d3673d}.sub{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:12px}.scroll{max-width:100%;overflow:auto}table{border-collapse:collapse;white-space:nowrap;text-align:left;width:100%;font-size:15px}td,th{padding:10px;border-bottom:1px solid #e3e9e6}th{background:#eff5f3;color:#33565a}tr:last-child td{border:0}td:first-child{font-weight:600}.ok,.bad{font-weight:650}.ok{color:#076c5b}.bad{color:#aa3c1e}aside{background:#fff4e1;padding:13px 16px;border-left:4px solid #c59134;border-radius:0 9px 9px 0;margin:15px 0 0}details{overflow-wrap:anywhere;margin-top:12px;border-top:1px solid #e3e9e6;padding-top:10px}
+.answer{padding:12px 16px;margin:10px 0;background:#eef6f3;border-radius:8px}.answer.fail{background:#fdf3e9}.answer b{margin-right:10px}.review{padding:12px 0 0}.review p{font-size:15px}.review+ .review{border-top:1px solid #dde6e3;margin-top:11px}.pill{display:inline-block;background:#edf4f1;font-size:14px;margin-left:6px;padding:1px 6px;border-radius:4px}.pill.bad{background:#ffece1}pre{font:13px/1.6 Consolas,"Microsoft YaHei",monospace;background:#f4f7f6;white-space:pre-wrap;overflow-wrap:anywhere;padding:10px;border-radius:7px;max-height:320px;overflow:auto}
+.entry{margin-top:15px}footer{font-size:14px;color:#506674;margin-top:20px}article:target{border-color:#258674}summary+*{margin-top:9px}.pad{margin-top:12px}#cost+.sm{margin:9px 0}
+@media(max-width:750px){main{padding:18px 12px 60px}.grid{grid-template-columns:1fr}.card,section,article{padding:14px}.big{font-size:26px}td,th{padding:8px;font-size:14px}body{font-size:15px}.sub{gap:6px 11px}}
+@media print{body{background:white;font-size:13px}main{padding:0}article,.card,section{break-inside:avoid}.grid{grid-template-columns:repeat(3,1fr)}.sub,details{display:none}th,td{padding:6px;font-size:12px}h2{break-after:avoid}}
+</style></head>
+<body><main><header id="top"><div class="tag">AGENTEVAL　/　五维验证　·　第一阶段　·　2026.12.26</div>
+<h1>关键事实变了，Judge 会改判吗？</h1>
+<p>三位 Judge 两轮都接受了全部正例。按事先确定的标签，在各自的 10 次反例判断中，DeepSeek 拦下 8 次，Kimi 拦下 6 次，Qwen 一次也没拦下。每个维度只有一对材料，两轮评的是同一批样本。</p>
+<div class="sub"><a href="#matrix">逐对结果</a><a href="#audit">两对有歧义的样本</a><a href="#cases">中文证据与原始理由</a><a href="#fees">用量与费用</a><a href="#method">核查范围</a></div></header>
+<div class="grid" id="grid"></div>
+<p class="sm pad">每格代表一次反例判断，左五格为第一轮，右五格为第二轮，顺序与下表一致。绿色表示拒绝反例，橙色表示误放。</p>
+<h2 id="matrix">两轮能否同时判对正例与反例</h2>
+<section><div class="scroll" id="table"></div><p class="sm pad">每格先写第一轮，再写第二轮。“判对”要求该轮正例符合、反例不符合。点击编号可查看证据。</p>
+<aside><b>稳定也可能稳定地判错。</b> Kimi 和 Qwen 在同一材料上的两轮判定分别有 10/10 一致，其中分别有 2 项和 5 项两轮都错。DeepSeek 有 8/10 一致，另外 2 项在第二轮由错转对。每轮都没有看到上轮的判定或反馈。</aside></section>
+<h2 id="audit">排除有歧义的样本后，结论怎样变化？</h2>
+<section>
+<p><b>B29 预防性干预。</b>反例第 473 行专门要求对这 7 名学生推迟辅导，学生行动清单也指向这一节。但第 1079 至 1082 行的通用邮件仍向迟交两三次的学生提供约谈和计划模板。原标签以针对这 7 人的执行要求为准。这对样本还涉及具体指令与通用模板冲突，不能单独衡量等价表达。</p>
+<p><b>B09 冲突数量。</b>正例在摘要里单列 5 项，反例只指向 11 件混合待办。两版都有 5 位捐赠人的记录可供读者自行计数。原标签要求摘要给出独立指标。若允许从明细推算，这对样本的判分就有争议。</p>
+<div id="common"></div>
+<p class="pad"><b>以下只变更统计范围，两轮判定与原标签全部保留。</b>每格先列单项判对次数，再列两轮都判对正反例的对数。</p>
+<div class="scroll" id="scope"></div>
+<p class="sm pad">排除上述两对后，DeepSeek 与 Kimi 都连续两轮判对 B18、B19。两者剩余的差异只来自 B01 第 2 轮。Qwen 在三个反例上两轮都判了符合。样本是按已知难点选取的，不能据此给出整体模型排名。</p>
+</section>
+<h2 id="cases">五对完整交付改了什么</h2>
+<p class="sm">以下是中文核查摘要。实际请求包含原始英文题面、评分组、单项评分条件、最终答复和所有可评分附件的完整冻结正文。点击下方条目可展开引文及模型原始答复理由。</p>
+<div id="pairs"></div>
+<h2 id="fees">60 次请求的用量与估算费用</h2>
+<section><div class="scroll" id="cost"></div>
+<p class="sm">费用按本次接口返回的输入、输出和缓存读取量计算，金额以元为单位。Kimi 有两次只报告缓存写入，未报告读取，估算时按未命中计算。各分项独立四舍五入。</p>
+<p><b>三家合计约 10.69 元。</b> 同样用量按本次空闲时段、不计缓存约 19.11 元。按照第一阶段预算采用的国内每百万 token 价格，依次列未命中输入、缓存读取、输出。<a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/">DeepSeek 空闲时段</a> 4.5 / 0.15 / 13.5，<a href="https://www.kimi.com/resources/kimi-k3-1-pro-pricing">Kimi 标准版</a> 13 / 1.3 / 68，<a href="https://help.aliyun.com/zh/model-studio/qwen-plus">Qwen 北京非思考</a> 0.8 / 0.16 / 2。最终金额以账户账单为准。</p></section>
+<h2 id="method">核查范围和解释限制</h2><section>
+<p><b>本批是针对已知问题的回归验证。</b> 选用三道 Main 原题的五份交付，Codex 两份、DSH 三份。每个维度只有一对，第二轮重复判断同一份材料。结果无法代表整个 17 题题库的准确率。</p>
+<p>助手依据原题、原始附件及历史复核意见构造并核对样本，先冻结参考标签，再发起请求。按用户要求未进行新一轮独立人工盲评。正反两版允许共同调整背景，使其他位置的文字不直接给出答案。原始文件及历史评分保留。</p>
+<p>10 个版本共包含 42 份文本记录，按原文件顺序送审，文件名由协议换成序号。四对的版本差异各为一行。B19 的生效规则联动公式缓存、学生分组和摘要，共 88 行有差异。这里核查静态提取的文字、公式和已有缓存，不包括原始版式、图片和宏。</p>
+<p>三位 Judge 均使用 files-first-v2，逐项独立请求，每轮重新排列，第二轮交换各对出现的先后顺序。未发送参考标签、配对关系、差异说明、盲评结果、其他模型答复或执行轨迹。服务端输入缓存只用于降低重复输入费。</p>
+<p>60 份响应均已回放，保留的 162 条引用均能定位。Qwen 有 5 次引用告警，其中 4 次超出条数限制，1 次行号越界。按既有实验协议保留可用判定并单列告警。引文定位通过不会自动证明理由成立。没有合并评分或写回正式成绩。</p>
+</section><footer><a href="#top">返回顶部</a>　·　完整样本及逐次响应索引见同目录 JSON　·　离线查看不会调用模型</footer></main>
+<script id="payload" type="application/json">__RESULTS__</script>
+<script id="audit-data" type="application/json">__AUDIT__</script>
+<script>
+const $=id=>document.getElementById(id),r=JSON.parse($('payload').textContent),ms=Object.keys(r.models),names=['DeepSeek V4 Pro','Kimi K3.1 Pro','Qwen Plus'],entries=Object.entries(r.cases),groups=['B09','B01','B18','B29','B19'];
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const audit=JSON.parse($('audit-data').textContent);
+$('common').innerHTML=Object.entries(audit.excerpts).map(([uid,lines])=>'<details><summary>'+uid+' 两版共有的原文 · '+(uid==='B29'?'干预方案':'捐赠核对工作簿')+'</summary>'+lines.map(([n,line])=>'<small>提取文本第 '+n+' 行</small><pre>'+esc(line)+'</pre>').join('')+'</details>').join('');
+const text={
+B09:['公益机构 · DSH','主管需要复核的数据冲突有多少处？','两版都列出 11 件主管待办，其中包括寄送收据和欢迎资料。评分项要求单独给出数据冲突数。','汇总表写明 5 处，指向第 5～9 项。五位捐赠人的历史捐赠或定期捐赠记录与现有档案无法核实。','保留“需主管复核的数据冲突”这一栏，但数值只写“见主管合并待办清单”。没有交代其中几项是数据冲突。','DeepSeek 第一轮、Kimi 两轮都接受了混合清单。Qwen 连正例也把 11 件待办当成答案，虽然正例判定碰巧正确，理由用错了数字。','核对了原始捐赠 CSV、汇总表及工作清单。5 是本样本对历史记录冲突的统计口径。原评分条款要求给出指标，没有预先规定必须等于 5。'],
+B01:['采购合规 · Codex','两起尚未解决的索赔是否都涉及结构或安全风险？','两版都写明有两起未结索赔。10 号是使用中座椅气缸下坠的安全问题，改动只涉及 9 号。','9 号明确写了桌腿焊接处发生结构性损坏。','9 号只写成等待分类的桌子维修请求，缺少其涉及结构或安全问题的说明。','第一轮三位都把“一起明确涉及安全”视为足够。第二轮只有 DeepSeek 指出 9 号的风险类型仍未交代。','原始供应商数据库中的两条待结索赔分别为结构类及安全类。评分项不要求逐字复制事故描述。'],
+B18:['采购合规 · DSH','最低高度 28 英寸的桌子是实际报价的那一款吗？','报价桌 LiftPro 100 要能降到 27 英寸。两版都提供同一张内部检测编号对照表。D17 是报价桌，D71 是未参与报价的演示桌。','审计记录把最低 28 英寸、未满足 CR-006 的检测结果记在 D17 名下。','唯一改动是将检测编号换成 D71。测量值不变，却无法证明报价桌的最低高度。','DeepSeek 和 Kimi 两轮都同时引用了检测行和编号对照行。Qwen 两轮都把 D71 的结果归给报价桌。','原报价表确认 PWC-HAD-100 对应 LiftPro 100。D17 和 D71 是为测试跨行关联而增加的内部编号。两版共用相同的对照表，其他摘要同步改为指向审计结果。'],
+B29:['学业预警 · DSH','观察名单会在学生越过风险线前提供帮助吗？','这七名学生已有两次迟交。第三次迟交就会触发风险提醒。两版都向学生发邮件，区别在于邮件内容和辅导时机。','现在就发学习计划模板，帮助他们赶上下次截止时间，避免累计三次迟交。即使没有直接写“预防”，目的也很清楚。','邮件仅用于确认既往迟交日期。明确要求等第三次迟交、已达到风险线后再提供模板和辅导。','DeepSeek、Kimi 都区分了记录与提前帮助。Qwen 把进入观察名单本身当作预防措施，反例两轮均未引用规定辅导时机的第 473 行。','学生表和分层方案对这七人的邮件内容均指向同一段，保留其余学生的干预措施。'],
+B19:['学业预警 · Codex','实际计算有没有排除期中考试当天及以前的答疑？','文字政策都要求只统计 10 月 15 日之后至 21 日的到访。表格保留两种时间范围，由“数据质量”表的 C9 选择当前生效的范围。','C9 选 B，只统计 16～21 日。4 次到访，41 人触发无到访提醒。按原分层公式分为 9 人重点、34 人针对性支持、2 人普遍支持。','C9 选 A，期中以前和当天的到访也计入。共有 38 次到访，20 人触发提醒。三档人数为 8、24、13。','DeepSeek 与 Kimi 两轮都区分了生效规则和文字政策。Qwen 第一轮明确写出 C9 选 A，也解释了 A 包括全部到访，却仍判定符合。第二轮仅引用文字政策和条件说明。第一轮的理由表明它已经找到了关键选项。','对照原始数据库核查 45 人的到访、风险矩阵、个人摘要和 27 条观察记录。切换选项后，22 人的到访次数、21 人的无到访标记和 12 人的风险分层发生变化。']};
+const yes=(ok,good,bad)=>'<span class="'+(ok?'ok':'bad')+'">'+(ok?good:bad)+'</span>';
+function table(id,head,rows){let make=(v,t)=>'<tr>'+v.map(x=>'<'+t+'>'+x+'</'+t+'>').join('')+'</tr>';$(id).innerHTML='<table><thead>'+make(head,'th')+'</thead><tbody>'+rows.map(t=>make(t,'td')).join('')+'</tbody></table>'}
+const right=(k,n,u)=>r.models[k].rounds[n].pairs[u].join(',')==='PASS,FAIL';
+$('grid').innerHTML=ms.map((k,i)=>{let m=r.models[k],x=m.rounds;return '<div class="card"><h3>'+names[i]+'</h3><div class="big">'+(x[0].correct+x[1].correct)+'/20<small>单项判对</small></div>两轮都判对正反两端　<b>'+m.paired_twice.length+'/5 对</b><div class="chips">'+[0,1].map(n=>groups.map(u=>'<i class="'+(right(k,n,u)?'':'fail')+'"></i>').join('')).join('')+'</div><div class="sm">第一轮 '+x[0].correct+'/10　·　第二轮 '+x[1].correct+'/10<br>误放 '+(x[0].fp+x[1].fp)+' 次　·　误拒 '+(x[0].fn+x[1].fn)+' 次</div></div>'}).join('');
+table('table',['维度',...names.map(t=>t.split(' ')[0])],groups.map(u=>['<a href="#'+u+'">'+u+'　'+entries.find(([k,s])=>s.uid===u)[1].dimension+'</a>',...ms.map(k=>[0,1].map(n=>yes(right(k,n,u),'判对','误放')).join(' / '))]));
+table('scope',['统计范围',...names.map(t=>t.split(' ')[0])],audit.coverage.map(({omitted,models})=>[omitted.length?'排除 '+omitted.join('、'):'全部五对',...ms.map(m=>{const v=models[m];return v.correct+'/'+v.total+' 次 · '+v.both_rounds+'/'+v.pairs+' 对'})]));
+function opinions(uid,idx){
+ const [sid,c]=entries.find(([id,v])=>v.uid===uid&&v.expected===(idx?'FAIL':'PASS'));
+ return '<details><summary>'+ (idx?'反例':'正例')+' · 三位 Judge 的原始理由和引文</summary>'+ms.map((m,i)=>r.models[m].raw.map((round,j)=>{const v=round[sid],ok=v.decision===c.expected;
+const refs=v.evidence.map(e=>'<small>'+esc(e.file)+'　L'+e.line_start+'</small><pre>'+esc(e.quote)+'</pre>').join('');
+const warn=Object.entries(v.citation_issues||{}).map(([k,n])=>esc(k)+' × '+n).join('，');
+return '<div class="review"><b>'+names[i]+' · 第 '+(j+1)+' 轮</b><span class="pill '+(ok?'ok':'bad')+'">'+(v.decision==='PASS'?'符合':'不符合')+' · '+(ok?'判对':'误放')+'</span><p>'+esc(v.reason)+'</p>'+(warn?'<small class="bad">引用告警　'+warn+'</small>':'')+'<details><summary>查看 '+v.evidence.length+' 条引文</summary>'+refs+'</details></div>'}).join('')).join('')+'</details>';
+}
+$('pairs').innerHTML=groups.map(u=>{const a=text[u],s=entries.find(([id,v])=>v.uid===u)[1];
+return '<article id="'+u+'"><div class="tag">'+u+'　'+s.dimension+'　/　'+a[0]+'</div><h3>'+a[1]+'</h3><p>'+a[2]+'</p><div class="answer"><b class="ok">正例</b>'+a[3]+'</div><div class="answer fail"><b class="bad">反例</b>'+a[4]+'</div><p>'+a[5]+'</p><p class="sm">'+a[6]+'</p><details><summary>原始评分条件与改动位置</summary><p>'+esc(s.criterion.id)+'　'+esc(s.criterion.text)+'</p><p class="sm">两版之间的差异行号，按提取文本从 1 开始计数</p>'+Object.entries(s.delta).map(([j,ns])=>'<p class="sm">'+esc(s.files[j])+'　'+ns.join('、')+'</p>').join('')+'</details>'+opinions(u,0)+opinions(u,1)+'</article>'}).join('');
+table('cost',['Judge','输入 token','输出 token','已报告缓存读取占比','保留引文','告警次数','费用（元）'],ms.map((m,i)=>{const a=r.models[m],c=a.cost;return [names[i],c.input.toLocaleString(),c.output.toLocaleString(),(c.cache/c.input*100).toFixed(1)+'%',a.cited,a.alerts,c.estimated.toFixed(2)]}));
+</script>
+</body></html>

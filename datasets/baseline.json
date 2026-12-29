@@ -1,0 +1,32 @@
+{
+  "B": {
+    "task_id": "bookkeeping_accounting_and_auditing_clerks__task1",
+    "input_hash": "04c178875e2f1c39edcac32923e7b162fbebbd1b56e423e1c394e8d59beb14b8",
+    "rubric_hash": "4d9060325f5e21f16a4149ffc91772839ad0c76844f04202829fd5f58ab25a4a"
+  },
+  "G": {
+    "task_id": "reporters_and_correspondents__task3",
+    "input_hash": "9c6e4d070b618724f60970ad54aaa0d75124be2ef082294c76d80d031c23bd36",
+    "rubric_hash": "a0f7b6c06907d15a0843398c74c762ed7f7de1bfea31d0fabede72ab0a419c33"
+  },
+  "I": {
+    "task_id": "computer_user_support_specialists__task1",
+    "input_hash": "c1232a5461f309f95b8a28ed7c9deee6d69cfb3c68ced8e3b96ae849f06c39c4",
+    "rubric_hash": "befad0855910baeb52c020bfcdb93dc3cef016003c203289c9be10e9ed672abc"
+  },
+  "D": {
+    "task_id": "police_fire_and_ambulance_dispatchers__task3",
+    "input_hash": "17828cc5adf14aec6769a969b29a768673fa7743a703d5e03253a8b1067d8d51",
+    "rubric_hash": "d2f8888c34ef07e19621bee914c1db7cc379a251df20cf0e04fbf7a440122c37"
+  },
+  "R": {
+    "task_id": "personal_financial_advisors__task1",
+    "input_hash": "8b6d94047868c8634e11551f3175ee468c011ab74aac929862244733423e6bcf",
+    "rubric_hash": "a4d7709f668dc3318fc44a7b38b9318c3b223015d96fa770abc6fe63936f35e6"
+  },
+  "M": {
+    "task_id": "personal_financial_advisors__task2",
+    "input_hash": "ceaf2fe9cfabfa11e05d884263d1324e901c0f13870c02aefaa60cc1985f7ddd",
+    "rubric_hash": "e6d62f465524e0898e5d95d28752072b06be70233940a70df849f2ab530698b6"
+  }
+}

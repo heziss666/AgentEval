@@ -1,0 +1,334 @@
+{
+  "revision": "63da70a21cd45caaa3fb0769701fe0c1bbff58de",
+  "hashes": {
+    "easy.parquet": "0cae350c6df420bc26beceb1c24071b52c02af11221ca5a4c3ee82ccad2bde70",
+    "bank-flower-rose.csv": "feb22fbe3a2482760b616f504eab8e67afa4c2d2e7176621d57308f4bb7dbe2f",
+    "ledger-flower-rose.csv": "b7de52baeaaae5eec74e2654e1fb0559449a85c2e87c369fe5c57ce2043e74ed",
+    "TCA_All_Approved_Grants_FY24.csv": "80644ee1a2ea74c7de6c0d5124f7db3c05046333eb757cd103ab92b266d3c2ff",
+    "TCA_All_Approved_Grants_FY25.csv": "17c0724bb31435efb7125784019df4b878b74f2a73bae7726dcec7bbfdab5cff",
+    "CD118_LANDAREA.txt": "bb007583d236429f932b4fa4a34c58e863bc4153e68ed65ee31b584fb7be490d",
+    "CD118_UR_POPAREA.txt": "6c45e03ed7aaa74927c93f1719928216985eea9c1355c1cab19746981d96c392",
+    "tab20_cd11820_zcta520_natl.txt": "2c018f9764ec601d3ae3fd5db225d00d69f1bb14fb8a3d18cb1753bdf5533c01",
+    "tab20_cd11820_zcta520_st19.txt": "d1160c84ba3fb7ccda563eef62354e965d92a67ddbe25fa2c64a2efca82561ab",
+    "fdny_brooklyn_dispatch_2018-01-01_0000_0030.csv": "98120725657293e0c444ab3c672a22165544c1e752d1b0a7a8efbc12a9495a2a",
+    "fdny_brooklyn_firehouses.csv": "e47e58aec79b3d8637d700626bd838071b187483c761248ca8610d156e42f946",
+    "SOFR.csv": "3edcb8afea22f3cead683fd45505daf69cbfb7578e059c6d24954ebf72ca1490",
+    "T10YIE.csv": "f4392fddf2ece54411ce5fa76f18a7a0da35b2aa7eda73982281b9a016fe2139",
+    "par-real-yield-curve-rates-2020-2023.csv": "ed5adee626d63a6c9bafa3d565b7fb772489e3158f3be2a1c11e80cae050d43d",
+    "par-yield-curve-rates-2020-2023.csv": "25877e5541442e8c8c642a3cf9709d8c20eb2c1603556e3ebd84545f1f0acfe2",
+    "DGS2.csv": "7f2689502d74a14e0c7de7b7ef9ccec1b570e5278b368c46bfcfdd43ba0e9d89",
+    "SP500.csv": "48f2ae3cb115b60ecc3e30cb53589b3119d0607c8fd686a7a5a7d943313a4604",
+    "T5YIE.csv": "69b432edddae9649362ca2c2321cb2760b8afd266f7193eb243ad913cc5512b7",
+    "VIXCLS.csv": "af2ee839d9f966960f6ee96a92da22849287f9fa3bbf80465a8f695ea966cbcb",
+    "tasks.parquet": "0bfb70b360ea934972bbc66402e7565c63c24eab60d755ac2c7b8fe139c165f7",
+    "assessments.csv": "8cc738fb88ad760571d6f2a23059bfee0ffcae3bcd830514c9cbd5c6d5a046f1",
+    "studentAssessment.csv": "fd5320786328d05af841ee7dd4b5871b9dada3b9fe9d6a3642b2f42635510a6e",
+    "studentInfo.csv": "7e6f3e474a5eee00639d2a414a6c7e928745823c2d2c2563ca1780145f99b0d6",
+    "studentRegistration.csv": "0d32676285372aaf2e7a80304e5b274b4fba24313e2ca4c04317225e1ec90170",
+    "api_changelog.csv": "4201c1d86baf5a2c99a23448c11e61047a67e003532cc86b13fe5e6f30c1bc98",
+    "api_usage_metrics.json": "b4a37a95b9dd84f16c05776a770d2db9c9d98011155432c109f82906678fa362",
+    "company_terminology.csv": "4b4b2b026f163149a7dbea1c67f18d53593ea34c2bc703834c6605931863cbda",
+    "current_api_docs_draft.md": "a58ee789471ec4a76e51f65ae540dd38ef8f5d665f387120e329c57460b3c3cf",
+    "doc_review_feedback.csv": "a33e657ea677552a3f72cf8d351066485d59072453d88b1a9fc899c7fb7d3e15",
+    "petstore_openapi.yaml": "6902d21f6c5cc59a8bff135646b7563de1fe6f57a88000eabb1bb3a6edecafec",
+    "support_tickets_excerpt.csv": "3f261cfd83c62535a5a907619cfd54b58a0ad72bd550f3e13f097ba42ff01d37",
+    "doc_audit_tracker.csv": "1891a66ca167165883fd267dce1b381e81259bbb4996576f152b463c56720355",
+    "restapidocs_combined_template.md": "016df23e8a524ff52b5e89384bbfa3e6a2f4e91a65fd2273cd479425f223317c",
+    "taskflow_api_docs_current.md": "b97719738852c700f65ec035ec9439fdd201b07adbc736da26df2363fe7c3017",
+    "taskflow_api_docs_current_v1.md": "42748ef92e6c3b44fc10718aec2d1ff611486db6db95ac343bcafa2d704d90a4",
+    "taskflow_openapi_v2_extract.yaml": "b7c3dfc2d60bf744b2784d1b3e6452cdb772d5a7820887403c53b123aeb58987",
+    "webhook_delivery_log.json": "83ca8f9ca6b04111eda53b0a4096f91176209eca2efcc0d80607c8917e588e5f",
+    "Box_Culvert_Project_Specifications.txt": "58fcabb785e5c3025aa30344ec09c160affd812326db9f0a59f9d1cbc41e5353",
+    "Material_Labor_Unit_Costs_2024.csv": "0bd9b77926d5f74af304e8b86830a803b827519408ac4818f27fdad56bc0a106",
+    "Quantity_Takeoff_Template.csv": "6275ba9e1c6ecedea3408e8355db2c8a4bc22fd7cd67e671c6f8dd3f25ea0898",
+    "Reinforcement_Schedule_Template.csv": "4db4377d85f4113fa9450ca35c28567c5f577ef216a34b82e9a0411ec582228f",
+    "nsf_herd_cs_rd_expenditures.xlsx": "e508be754b6eddfce82bcf15c0d3d62a60d9ba86e316af2bcdb5cd6daeff87bf",
+    "project_schedule_wbs.csv": "43cee49ca10518a566ed5d4e5ac7f981885709f266b7f02075419d27e3c3dd27",
+    "researcher_computing_survey.db": "b868d8fae2a05f65e08b6d2ae2dcf9f1cb109daa43ba45a12301febdc9bda163",
+    "vendor_hardware_quote.xlsx": "66b0537d3029c5dd47abd9f516443952fd55c83832b181ba4bd4642e45180951",
+    "bid_tabulation_template.xlsx": "61eaf1019f128b0e197879939cd4fe233c353b9005dbe6a588ca2775291b04a7",
+    "budget_amendment_memo.txt": "5cee5a8dfd9180d61d9df97d1b9d7c3cd4e1bf4d562b1a432bdce1ffba7b099e",
+    "compliance_requirements.csv": "0f0e7a1a7ffc6ab9272598f127d674c738e3021d6d71a9a66e0a6f4b5a8a8010",
+    "purchase_requisition_PR2025_0042.csv": "ba4d7a499b3c9f3abc4653e0d35cdc38d813335cbb5c9e864f1b9292ed053f45",
+    "quotation_vendor_A_meridian_office.csv": "cbd9e53fafc1b5a55194ac81adf769f86a278ce16312f391308756591ed5ef4b",
+    "quotation_vendor_B_atlas_furnishings.csv": "a78642ce429e4c87b868a3b88986612372d9bb2ae6939be3ec8f7c5dcf2ac5d0",
+    "quotation_vendor_C_pinnacle_workspace.csv": "25a5b43f595a8cb28d739773686b121b5dc538bc2d8608c40090a26584a8251a",
+    "vendor_evaluation_template.xlsx": "027f5d237319f060199d7e01edacbe98f992298782100cb6d7bedc5517039bf2",
+    "vendor_history.db": "efa4d31dae6af614ef2b98e25edb4eac653b95f7bf73421dfed143733d847283",
+    "HR_Employee_Attrition_Data.csv": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "job_applicants.csv": "9c36b59a050dab6c746e676f04fcff160e0cc99c689deaed29048df26de63aba",
+    "job_requirements_matrix.xlsx": "86c4031b6bef4185092bd7a0abd0860744052a925b2bab9a84177daeb3ec002f",
+    "ap_aging_report_nov2024.csv": "212df0b5440cb95a202b0a3d135e4ca06ec75f20eec4f55109b263ac3cfb4b2b",
+    "bank_statement_dec2024.csv": "b99a67650a3576f00d4ff94bb536315ad3e0a48906b4773fe20144d8a3490787",
+    "chart_of_accounts_template.xlsx": "9eb6fa29f98266b59ce44126ede8b2b72f94260b3c55346ccdf7fa3d1a872634",
+    "company_cashbook_dec2024.xlsx": "b520266fa9304db423a6bd6b4b7ebcabbe19c7b6c3fb0b1740aa2f4c048d292c",
+    "monthly_budget_dec2024.csv": "f4108ffe84001c8d4d454302668a592f489a443af37240af3009b0172fda8897",
+    "vendor_invoices_dec2024.csv": "ec552dc8b8f69027a77bf90a3b2adc2980605505ba99174be00b8cce4efa1571",
+    "Donor_Database_Template.xlsx": "86983b43c8fdf963557ad817b7d117ddfbb1eb76ec8b0181c9ce72f110fef790",
+    "Incoming_Donations_Q4_2024.csv": "a164336ff494d4b8e9537425dc5655033e74b2b9d01c1c904ab7c60e37571c8c",
+    "Sample_Acknowledgement_Letter.docx": "af2ea2b9f10142e4bf13e41be7070952ce27181f801f72c70a4927adf8138c00",
+    "Staff_Email_from_Director.txt": "fd3513fc813fe36afa43e5a194369240659768beacd367b6604ced0da9c71388",
+    "Training_Attendance_Template.xlsx": "1ed08176c3137fcdf06ed95cff73c7e03f9d2e127e98215edc398ed1b2b3cdc7",
+    "Volunteer_Registration_List.csv": "b88c18332b008ba83f3a15f4b746a5ede95fe7bc38c8c49e6bb90ad6c5995574",
+    "Effective_Advising_Practice_Guide.pdf": "4bfedc30cb711341e31f8a39ae5e2c6e265c7d7d1a8588cd44708a7622ddbe9b",
+    "SOCI201_Fall2024.db": "5ebae23460d7d2bf02e85b2c0b10091bb17850aa48f6814018d9d50636f03a21",
+    "SOCI201_Grading_Rubric.xlsx": "43e0c48ab055fce7c8ab44c0c4704a97df11ecd81903681f116e1c8d9bf81b4c",
+    "student-por.csv": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+    "current_replenishment_process.docx": "8e64cc47d3a3d70eb3e90669f9110c2cb03e90bd0294b877b64f38a595fc4bc9",
+    "inventory_snapshot_dec2020.csv": "4da9c8e6d846b9968e4d293a5eb2bd67ec575c2bf0286a6a3bdc201cc43bfc51",
+    "supplier_performance.db": "9f17b170ef76285dc8b7c847c8bc46b613751f898a9a843ce8ce9140ae39ceaa",
+    "warehouse_sales_2019_2020.csv": "acee67eb2e86ca2cd577f330a2d5dedebafbaf118645e2eabd6dbaa381ecb0a1"
+  },
+  "tasks": {
+    "B": [
+      "bookkeeping_accounting_and_auditing_clerks__task1",
+      "银行对账",
+      "bank-flower-rose.csv",
+      "ledger-flower-rose.csv"
+    ],
+    "G": [
+      "reporters_and_correspondents__task3",
+      "拨款分析",
+      "TCA_All_Approved_Grants_FY24.csv",
+      "TCA_All_Approved_Grants_FY25.csv"
+    ],
+    "I": [
+      "computer_user_support_specialists__task1",
+      "选区邮寄表操作指南",
+      "CD118_LANDAREA.txt",
+      "CD118_UR_POPAREA.txt",
+      "tab20_cd11820_zcta520_natl.txt",
+      "tab20_cd11820_zcta520_st19.txt"
+    ],
+    "D": [
+      "police_fire_and_ambulance_dispatchers__task3",
+      "布鲁克林消防调度复盘",
+      "fdny_brooklyn_dispatch_2018-01-01_0000_0030.csv",
+      "fdny_brooklyn_firehouses.csv"
+    ],
+    "R": [
+      "personal_financial_advisors__task1",
+      "退休收入利率比较",
+      "SOFR.csv",
+      "T10YIE.csv",
+      "par-real-yield-curve-rates-2020-2023.csv",
+      "par-yield-curve-rates-2020-2023.csv"
+    ],
+    "M": [
+      "personal_financial_advisors__task2",
+      "退休前市场回顾",
+      "DGS2.csv",
+      "SP500.csv",
+      "T5YIE.csv",
+      "VIXCLS.csv"
+    ],
+    "S": [
+      "sociology_teachers_postsecondary__task1",
+      "大学成绩与跟进预警",
+      "assessments.csv",
+      "studentAssessment.csv",
+      "studentInfo.csv",
+      "studentRegistration.csv"
+    ],
+    "T": [
+      "technical_writers__task2",
+      "Petstore 迁移与文档影响分析",
+      "api_changelog.csv",
+      "api_usage_metrics.json",
+      "company_terminology.csv",
+      "current_api_docs_draft.md",
+      "doc_review_feedback.csv",
+      "petstore_openapi.yaml",
+      "support_tickets_excerpt.csv"
+    ],
+    "F": [
+      "technical_writers__task3",
+      "TaskFlow 接口文档核对与迁移",
+      "doc_audit_tracker.csv",
+      "restapidocs_combined_template.md",
+      "taskflow_api_docs_current.md",
+      "taskflow_api_docs_current_v1.md",
+      "taskflow_openapi_v2_extract.yaml",
+      "webhook_delivery_log.json"
+    ],
+    "C": [
+      "civil_engineers__task1",
+      "土木工程 · 涵洞造价与投标比较",
+      "Box_Culvert_Project_Specifications.txt",
+      "Material_Labor_Unit_Costs_2024.csv",
+      "Quantity_Takeoff_Template.csv",
+      "Reinforcement_Schedule_Template.csv"
+    ],
+    "H": [
+      "computer_and_information_research_scientists__task2",
+      "科研计算 · GPU 集群审计与预算",
+      "nsf_herd_cs_rd_expenditures.xlsx",
+      "project_schedule_wbs.csv",
+      "researcher_computing_survey.db",
+      "vendor_hardware_quote.xlsx"
+    ],
+    "P": [
+      "purchasing_agents_except_wholesale_retail_and_farm_products__task3",
+      "采购 · 三家供应商比价与合规审计",
+      "bid_tabulation_template.xlsx",
+      "budget_amendment_memo.txt",
+      "compliance_requirements.csv",
+      "purchase_requisition_PR2025_0042.csv",
+      "quotation_vendor_A_meridian_office.csv",
+      "quotation_vendor_B_atlas_furnishings.csv",
+      "quotation_vendor_C_pinnacle_workspace.csv",
+      "vendor_evaluation_template.xlsx",
+      "vendor_history.db"
+    ],
+    "A": [
+      "human_resources_specialists__task1",
+      "人力资源 · 离职分析与岗位匹配",
+      "HR_Employee_Attrition_Data.csv",
+      "job_applicants.csv",
+      "job_requirements_matrix.xlsx"
+    ],
+    "L": [
+      "bookkeeping_accounting_and_auditing_clerks__task2",
+      "会计 · 月末关账与预算差异",
+      "ap_aging_report_nov2024.csv",
+      "bank_statement_dec2024.csv",
+      "chart_of_accounts_template.xlsx",
+      "company_cashbook_dec2024.xlsx",
+      "monthly_budget_dec2024.csv",
+      "vendor_invoices_dec2024.csv"
+    ],
+    "N": [
+      "secretaries_and_administrative_assistants_except_legal_medical_and_executive__task1",
+      "行政 · 捐赠核对与志愿者登记",
+      "Donor_Database_Template.xlsx",
+      "Incoming_Donations_Q4_2024.csv",
+      "Sample_Acknowledgement_Letter.docx",
+      "Staff_Email_from_Director.txt",
+      "Training_Attendance_Template.xlsx",
+      "Volunteer_Registration_List.csv"
+    ],
+    "E": [
+      "sociology_teachers_postsecondary__task1",
+      "高校教学 · 学业风险与分级干预",
+      "Effective_Advising_Practice_Guide.pdf",
+      "SOCI201_Fall2024.db",
+      "SOCI201_Grading_Rubric.xlsx",
+      "student-por.csv"
+    ],
+    "W": [
+      "supply_chain_managers__task1",
+      "供应链 · 补货策略与合同谈判",
+      "current_replenishment_process.docx",
+      "inventory_snapshot_dec2020.csv",
+      "supplier_performance.db",
+      "warehouse_sales_2019_2020.csv"
+    ]
+  },
+  "counts": {
+    "B": [
+      9,
+      72,
+      28
+    ],
+    "G": [
+      11,
+      88,
+      28
+    ],
+    "I": [
+      9,
+      75,
+      27
+    ],
+    "D": [
+      10,
+      85,
+      32
+    ],
+    "R": [
+      8,
+      70,
+      24
+    ],
+    "M": [
+      9,
+      74,
+      27
+    ],
+    "S": [
+      9,
+      74,
+      28
+    ],
+    "T": [
+      8,
+      60,
+      32
+    ],
+    "F": [
+      12,
+      84,
+      41
+    ],
+    "C": [
+      7,
+      50,
+      25
+    ],
+    "H": [
+      10,
+      82,
+      37
+    ],
+    "P": [
+      11,
+      96,
+      44
+    ],
+    "A": [
+      8,
+      64,
+      27
+    ],
+    "L": [
+      8,
+      52,
+      32
+    ],
+    "N": [
+      7,
+      60,
+      27
+    ],
+    "E": [
+      8,
+      68,
+      32
+    ],
+    "W": [
+      8,
+      64,
+      31
+    ]
+  },
+  "main_tasks": [
+    "T",
+    "F",
+    "C",
+    "H",
+    "P",
+    "A",
+    "L",
+    "N",
+    "E",
+    "W"
+  ],
+  "mirrors": {
+    "L": {
+      "f1040sc--2024.pdf": {
+        "url": "https://www.irs.gov/pub/irs-prior/f1040sc--2024.pdf",
+        "sha256": "f56bfd48f3604fc015b7ea22a70c6c36535a723ba84a2b9a961bc9838d070ce6"
+      }
+    }
+  }
+}

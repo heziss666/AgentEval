@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#142f43;background:#f3f6f8;max-width:1140px;margin:36px auto;padding:0 24px}
+header,section{padding:24px 32px;border-radius:16px;background:white;border:1px solid #d7e1e8;margin-bottom:22px}
+header{background:#103848;color:white;border:none;border-left:6px solid #20b69e}
+header small,header b{color:#82e4d5;letter-spacing:1px}
+h1,h2{margin:6px 0 10px;line-height:1.3}
+header p{margin:8px 0}
+small{display:block;color:#527086;font-size:12px;letter-spacing:.4px}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:14px}
+td,th{padding:11px 12px;text-align:left;border-bottom:1px solid #dfe8ed;overflow-wrap:anywhere}
+td:first-child{width:13%}td:nth-child(2){width:39%}td:nth-child(3){width:16%}
+th{background:#ecf3f6}
+tr{break-inside:avoid}tr:has(.FAIL){background:#fff5f1}
+b{color:#087768}
+.FAIL,.ERROR{color:#b93823}.REVIEW{color:#946016}.UNASSESSED{color:#637889}
+@media(max-width:700px){body{padding:0 8px;margin:12px auto}header,section{padding:14px}th,td{padding:7px 4px}table{font-size:12px}h1{font-size:21px}}
+@media print{body{margin:0;padding:0;background:white}header,section{padding:10px;border:0}header,header small,header b{color:#143448;background:white}section{break-before:page}td,th{font-size:10pt;padding:5px}}
+
+.summary td{width:auto}.summary a{color:#006960;font-weight:650}section{overflow-x:auto}td{vertical-align:top}td small{margin-top:5px}table:not(.summary) td:nth-child(2){width:27%}table:not(.summary) td:nth-child(3){width:13%}

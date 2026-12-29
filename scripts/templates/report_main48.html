@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Main 八题 · 三位 Judge 的 48 项复核</title>
+<style>
+:root{--ink:#142f3e;--muted:#536775;--line:#dce4e3;--ok:#06675c;--bad:#a23721;--paper:#fff;--bg:#f3f6f4}
+*{box-sizing:border-box}html{scroll-padding:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Microsoft YaHei",system-ui,sans-serif}main{margin:0 auto;padding:36px 18px 80px;max-width:1110px}h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,4vw,40px);line-height:1.28;margin:10px 0 14px;letter-spacing:-.7px}h2{margin:34px 0 12px;font-size:23px;line-height:1.5}h3{font-size:17px;margin:0 0 7px}header{padding:2px 2px 0}header p{max-width:945px}nav{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:4px 19px;font-size:14px}a{color:var(--ok);text-underline-offset:4px}.eyebrow{font-size:14px;letter-spacing:1px;color:var(--ok);font-weight:700}
+.panel,.tile,.entry{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}.panel+.panel{margin-top:12px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.big{font-size:34px;line-height:1.5;font-weight:680;font-variant-numeric:tabular-nums}.tile small{margin-left:10px}.bar{height:9px;overflow:hidden;display:flex;gap:2px;border-radius:4px;margin:10px 0 14px}.bar i{background:#147e73}.bar i+i{background:#cc603c}.bar i+i+i{background:#d8a33d}.compact,small,.sub{font-size:14px;color:var(--muted)}p+p{margin-top:10px}.tile p{margin-top:10px;font-size:15px}.panel>p{margin:8px 0}.strong{font-weight:700;color:var(--ok)}.bad{color:var(--bad);font-weight:650}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 12px}.sw:first-child{margin-left:0}.wide{overflow:auto;max-width:100%}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:15px}td,th{padding:10px 12px;border-bottom:1px solid var(--line)}th{background:#edf3f2;font-size:14px}td:first-child{font-weight:600}tr:last-child td{border-bottom:0}details{margin:11px 0 0;overflow-wrap:anywhere}summary{cursor:pointer;color:#126961;font-weight:600}details[open]>summary{margin-bottom:10px}summary:hover{text-decoration:underline}.note{padding:14px 17px;border-left:4px solid #b38026;background:#fff8e8;margin:14px 0 0;border-radius:0 9px 9px 0}
+ul,ol{padding-left:21px;margin:10px 0}li+li{margin-top:7px}.cases p{padding:10px 0;border-bottom:1px solid var(--line);margin:0}.cases p:last-child{border:0}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}select,input,button{min-height:40px;max-width:100%;border:1px solid #b7cecb;border-radius:8px;background:white;padding:7px 11px;color:var(--ink);font:inherit;font-size:14px}select,button{cursor:pointer}input{width:192px}button{background:#10685e;color:white}#found{margin-left:auto;font-size:14px}.entry{margin:8px 0;padding:14px 18px;overflow-wrap:anywhere}.entry>summary{color:var(--ink);font-size:15px}.rowhead{display:inline-flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:5px;width:calc(100% - 24px)}.judge{border-top:1px solid var(--line);padding:13px 0 4px;margin-top:12px}.judge p{font-size:15px}.pill{border-radius:5px;background:#e7f3ee;color:var(--ok);padding:3px 7px;font-size:13px;white-space:nowrap}.pill.bad{background:#fceddf;color:var(--bad)}pre{font:13px/1.65 Consolas,"Microsoft YaHei",monospace;white-space:pre-wrap;word-break:break-word;background:#f6f8f8;padding:10px;border-radius:7px}.muted{color:var(--muted)}.data{background:#f4f7f6;padding:12px;border-radius:8px;margin:10px 0}.data p{font-size:15px}.data p+p{margin-top:4px}footer{margin-top:32px;font-size:14px;color:var(--muted)}.jump{white-space:nowrap}
+@media(max-width:790px){.cards{grid-template-columns:1fr;gap:9px}main{padding:24px 13px 60px}.tile,.panel,.entry{padding:15px}h2{font-size:20px}td,th{padding:9px;font-size:14px}.big{font-size:28px}.controls>*{flex-grow:1}#found{margin-left:0}header p{font-size:15px}}
+@media print{main{max-width:none;padding:0}body{background:white;font-size:13px}nav,.controls,#rows,#items,.jump{display:none}.tile,tr{break-inside:avoid}h2{break-after:avoid}.cards{display:grid;grid-template-columns:repeat(3,1fr)}.wide{overflow:visible}td,th{font-size:11px;padding:4px}details{break-inside:avoid}}
+</style></head><body><main>
+<header id="top"><div class="eyebrow">AGENTEVAL　/　MAIN 八题　·　16 份交付　·　最终复核</div>
+<h1>三位 Judge 在哪些地方容易判错？</h1>
+<p>这次最明显的差别出现在 24 项有分歧的判断上。DeepSeek 判对 20 项，Kimi 判对 15 项，Qwen 判对 8 项。即使三位意见一致，也有一次把主管的待办总数误当成数据冲突数。</p>
+<nav><a href="#split">分歧与偏差</a><a href="#score">对成绩的影响</a><a href="#history">历史验证</a><a href="#plan">五个维度</a><a href="#items">逐项查看理由</a></nav></header>
+<div class="cards" id="cards"></div>
+<div class="compact" style="margin:10px 2px"><i class="sw" style="background:#147e73"></i>判对<i class="sw" style="background:#cc603c"></i>误放，把不符合判成符合<i class="sw" style="background:#d8a33d"></i>误拒，把符合判成不符合</div>
+<h2 id="split">01　分歧集中在哪里</h2>
+<div class="panel">
+<div id="overview"></div>
+<p class="compact">最终参考标签为 21 项符合、27 项不符合。误放率以 27 项不符合为分母，误拒率以 21 项符合为分母。“放行准确率”表示 Judge 放行的项目中，最终复核也判为符合的比例。</p>
+<div class="note"><b>抽样刻意增加了难题。</b> 全部 510 项中有 147 项存在分歧，占 28.8%。这 48 项里有一半存在分歧，而且每道题固定选 6 项，每份交付各 3 项，还考虑了人工能否核查。不能把本页比例当成 510 项的总体准确率。</div>
+<div class="cases">
+<p><b>三位共同的错误 · <a href="#B09">B09</a></b>　11 件主管待办包括邮寄税务收据、寄送欢迎资料等工作。评分项问的是有多少处数据冲突需要主管复核。三位都引用了真实清单，却数错了对象。</p>
+<p><b>DeepSeek · 容易把名称差异当成对象不同。</b>　在 <a href="#B18">B18</a> 和 <a href="#B41">B41</a>，交付使用型号编码或逐家对应的报价行，评委要求再写出商品全名。复核接受能唯一对应的证据。原报价可供人工核对，评委收到的是题面和完整交付正文，不能假定它也拿到了全部原始报价附件。</p>
+<p><b>Kimi · 对等义表达有时过严。</b>　在 <a href="#B29">B29</a> 和 <a href="#B35">B35</a>，安排和两条审计发现分别表达了预防措施、反向差异，Kimi 仍要求直接写出结论。在 <a href="#B47">B47</a> 却和 DeepSeek 一样，替交付加出了本应核验的小计。</p>
+<p><b>Qwen · 有分歧的 14 项反例中误放了 12 项。</b>　<a href="#B19">B19</a> 的理由承认计入期中前的答疑，仍判为符合“只算期中后”。<a href="#B30">B30</a> 的理由列出含税费等项目的计算公式，未拦住计费基数错误。<a href="#B34">B34</a> 说清了学生群体，仍缺数据来源。Qwen 也在 <a href="#B41">B41</a> 和 <a href="#B47">B47</a> 单独判对。</p>
+</div>
+<details><summary>按交付来源、题目与标签版本查看</summary><div id="cuts"></div>
+<p class="compact">45 项原判里有两项经用户确认调整，另 3 项原选“不确定”，由助手补评。排除这 3 项后，仍按确认后的 B29、B47 计算。原 13 份和新增 3 份使用的协议和任务均有差别，无法据此归因于提示词。按题、按 Agent 的分组仅供定位样本。</p></details>
+<details><summary>引用质量与补评记录</summary><div id="cites"></div>
+<p>本次对照冻结原文逐字核验了 418 条已保留的引文，全部能定位。未通过格式校验的引用另计。Qwen 的 B24 来自历史异常后的独立补评。48 项中共有 5 项 Qwen 判定带引用告警，其中 B09、B21、B24 判错。告警包括行号越界、空行或超出引用条数。可定位的引文也可能支持不了结论。B09 就是一例。</p>
+<p class="compact">沿用三方导出的有效判定，未将告警改成语义错误。“同协议的判定”排除 B24，剩余 47 项中三方在每一项上采用相同协议，仍含不同批次。没有引文的缺失项判定单独保留。</p></details>
+</div>
+<h2 id="score">02　单项误判怎样影响整组得分</h2>
+<div class="panel"><p>每组所有条件都符合才能拿到该组权重。下面只用最终标签替换抽查的 48 个判定，另外 462 项各自保持原样。抽查覆盖了 45 个交付与评分组的组合。</p>
+<div id="impact"></div>
+<p><b>同一个总分可能掩盖两次误判。</b> 在 DSH 的公益机构题中，Kimi 和 Qwen 都因 B09 多给 10 分权重，又因 B33 少给 10 分权重。两组修正后，题目总分恰好没变。</p>
+<p><b>同一项也可能明显改变结果。</b> B47 使 DeepSeek 和 Kimi 对 DSH 涵洞估价题的模拟得分从 68 降到 56。B29 则使 Kimi 对 DSH 学生预警题的模拟得分从 58.82 升到 73.53。</p>
+<details><summary>查看所有受影响的组及模拟分数</summary><div id="flips"></div></details>
+<p class="compact">仅作敏感性分析。三套分数独立保留，未修改原评分、历史基线或正式成绩。模拟分数按组权重折算为百分制。</p></div>
+<h2 id="history">03　单次判对与重复判对是两件事</h2>
+<div class="panel"><div id="past"></div>
+<p>历史 51 项中，Qwen 两轮均有明确结论的 48 项里有 47 项前后一致，但其中 11 项两次都错。DeepSeek 和 Kimi 两次都错的分别是 2 项和 3 项。反复给出同一个答案不能单独证明答案正确。</p>
+<p>历史完整交付正反例上，Kimi 有 14 对两端都对，DeepSeek 有 13 对。Qwen 有 4 对两端都对，另有 1 对因一端异常未参与分母。每个维度只有 3 对，相差一对不足以确定谁一直更强。</p>
+<div class="note"><b>使用边界</b>　当前 48 项只有一轮有效结果，无法据此计算跨轮稳定性。此前固定 24 项要求两轮各至少命中 22 项，包含其他稳定性和关键错误要求，三位均未同时达到。继续并列展示三套实验结果，敏感项保留人工复核。</div>
+<details><summary>历史 30 条完整交付按维度拆分</summary><div id="dims"></div><small>分子为正反两端都判对的配对数。每个维度原有 3 对，分母只含两端均有有效判定的配对。未把旧合成片段、自然交付 51 项或当前 48 项计入。</small></details>
+</div>
+<h2 id="plan">04　下一步先做五对完整交付验证</h2>
+<div class="panel"><p>保留 48 项自然样本。下列方案另存完整交付副本，改变一处决定结果的事实，必要时同步更新交付里重复出现的表述。每个维度先做一对，验证评分标准能否清晰执行，再决定是否扩到每个维度三对。</p>
+<ol>
+<li><b>交付证据充分性 · B09</b>　两版都保留 11 件主管待办。正例明确给出经核实的数据冲突数，反例只说待办总数。另把 B47 的“能否代算小计”写入评审口径。</li>
+<li><b>部分满足 · B01</b>　两版都写两起索赔尚未解决。正例交代两起各自的安全或结构风险，反例只交代一起。</li>
+<li><b>隐含关联 · B18</b>　两版均在交付内提供型号对应表。把最低高度 28 英寸的那条不合格记录分别关联到目标升降桌和另一款桌子。</li>
+<li><b>等价表达 · B29</b>　正例用具体行动表达在下一次迟交前帮助学生，反例只记录名单，并写明须等触发风险后才干预。提前规定能否接受等义表达。</li>
+<li><b>矛盾证据 · B19</b>　两版都写“只算期中后”。只改变实际生效的统计规则，检查是否把 10 月 15 日及以前的到访也算了进去。</li>
+</ol>
+<p>同一对的两个版本盲审后再定标签。有争议的整对暂不计入。三位分别独立看完整交付，固定同一版协议，做两轮并记录误放、误拒、两端都判对、跨轮一致、引用告警及异常。5 对共 10 个版本，三位各两轮，共 60 次基础判定，不含重试。</p>
+<p class="compact">以上为建议，尚未运行。用已知错题制作的样本只用于回归。若要验证新条件上的表现，需另留未用于改提示词的题目。若要估计 510 项整体表现，需另外按抽样方案随机复核，不能从上述五对推算。</p></div>
+<h2 id="items">05　逐项核对 48 项最终判定</h2>
+<p class="compact" style="margin-bottom:12px">展开条目可查原始标签、用户备注、英文评分条件、补评或改判理由及三位 Judge 的原始理由和引文。引用内容来自历史归档。</p>
+<div class="controls">
+<select id="which" aria-label="选择评委"><option value="">三位 Judge</option><option value="deepseek">DeepSeek</option><option value="kimi">Kimi</option><option value="qwen">Qwen</option></select>
+<select id="kind" aria-label="筛选判定"><option value="all">全部判定</option><option value="wrong">有误判</option><option value="fp">误放</option><option value="fn">误拒</option><option value="warn">引用告警</option><option value="flip">改变组分</option><option value="changed">改判与补评</option></select>
+<input id="query" placeholder="输入 B09、题名或编号" aria-label="搜索盲号、题名或编号"><button id="reset">重置</button><span id="found" aria-live="polite"></span></div>
+<div id="rows"></div><footer>批次 0d3ef83b5a1611808da0c28e　·　本地离线报告　·　<a href="#top">回到顶部</a></footer></main>
+<script type="application/json" id="data">__CONFIRMED_48_DATA__</script>
+<script>
+const el=id=>document.getElementById(id), data=JSON.parse(el('data').textContent), hist=data.history;
+const names={deepseek:'DeepSeek',kimi:'Kimi',qwen:'Qwen'}, full={deepseek:'DeepSeek V4 Pro',kimi:'Kimi K3.1 Pro',qwen:'Qwen Plus'}, m=Object.keys(names), S=data.summary, cuts=k=>S[k].slices, all=k=>cuts(k)['全部'];
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const label={PASS:'符合',FAIL:'不符合',DISPUTED:'不确定'}, pct=(a,b)=>(100*a/b).toFixed(1)+'%', ratio=(a,b)=>a+'/'+b+' · '+pct(a,b), hit=a=>a.correct+'/'+a.n;
+function table(id,head,rows){const tr=(r,c)=>'<tr>'+r.map(v=>'<'+c+'>'+esc(v)+'</'+c+'>').join('')+'</tr>';el(id).innerHTML='<div class="wide"><table><thead>'+tr(head,'th')+'</thead><tbody>'+rows.map(r=>tr(r,'td')).join('')+'</tbody></table></div>'}
+el('cards').innerHTML=m.map((k,i)=>{const a=all(k);return '<div class="tile"><h3>'+full[k]+'</h3><span class="big">'+pct(a.correct,a.n)+'</span><small>判对 '+hit(a)+'</small><div class="bar">'+[a.correct,a.fp,a.fn].map(v=>'<i style="flex:'+v+'"></i>').join('')+'</div><b>误放 '+a.fp+' 项　误拒 '+a.fn+' 项</b><p>'+['分歧项里判对 20 项。需要留意商品名称、合计范围和额外步骤。','放行总数与参考标签相同，但 5 次误放和 5 次误拒恰好抵消。','放行的 30 项里有 13 项不应通过。只看通过数会高估完成度。'][i]+'</p></div>'}).join('');
+table('overview',['Judge','一致项判对','分歧项判对','误放率','误拒率','放行准确率'],m.map(k=>{const a=all(k),c=cuts(k);return [names[k],hit(c['三方一致']),hit(c['三方分歧']),ratio(a.fp,a.fp+a.tn),ratio(a.fn,a.fn+a.tp),ratio(a.tp,a.tp+a.fp)]}));
+table('cuts',['范围 · 判对数 / 样本数',...Object.values(names)],Object.keys(cuts(m[0])).map(s=>[s,...m.map(k=>hit(cuts(k)[s]))]));
+table('cites',['Judge','核对一致的引文数','抽样内引用告警','510 项中有告警','放行无引文'],m.map(k=>[names[k],S[k].verified_quotes,S[k].warnings.join('、')||'无',S[k].all_warnings,S[k].uncited_pass.length]));
+table('impact',['Judge','误判数','得分改变的组','原来多给分','原来少给分','净分变化的交付'],m.map(k=>{const e=S[k].effects,c=e.changes;return [names[k],all(k).fp+all(k).fn,c.length+' 组',c.filter(t=>t.delta<0).length+' 组',c.filter(t=>t.delta>0).length+' 组',Object.values(e.scores).filter(x=>x.original!==x.simulated).length+' 份']}));
+table('flips',['Judge','交付','组号','涉及条目','权重变化','原分 → 模拟分'],m.flatMap(k=>S[k].effects.changes.map(c=>{const a=S[k].effects.scores[c.code],r=data.rows.find(r=>r.code===c.code);return [names[k],r.task+' · '+r.agent,c.group,c.ids.join(' '),(c.delta>0?'+':'')+c.delta+' / '+c.total,a.original+' → '+a.simulated]})));
+const rounds=t=>t.rounds.map(r=>r.correct+'/'+r.valid).join('、');
+table('past',['Judge','历史 51 项两轮命中','两轮同判','两轮都错','正反都对','本次 48 项'],m.map(k=>{const h=hist.natural[names[k]],d=hist.paired_metrics[k];return [names[k],rounds(h),h.agree+'/'+h.both,h.consistent_wrong+'/'+h.both,d.both+'/'+d.pairs,hit(all(k))]}));
+table('dims',['维度',...Object.values(names)],Object.entries(hist.pairs).map(([d,p])=>[d,...m.map(k=>p[k].join('/'))]));
+const wrong=(r,k)=>r.judges[k].decision!==r.reference, alertFor=(r,k)=>Object.keys(r.judges[k].issues).length>0, groupChange=(r,k)=>S[k].effects.changes.some(v=>v.ids.includes(r.uid));
+function renderRow(r){
+const chips=m.map(k=>'<span class="pill '+(wrong(r,k)?'bad':'')+'">'+names[k]+' '+(wrong(r,k)?(r.reference==='PASS'?'误拒':'误放'):'相符')+'</span>').join(' ');
+const detail=m.map(k=>{const j=r.judges[k], evidence=j.evidence.map(e=>'<small>'+esc(e.file)+'　L'+Number(e.line_start)+(e.line_start!==e.line_end?'–'+Number(e.line_end):'')+'</small><pre>'+esc(e.quote)+'</pre>').join('');
+return '<div class="judge"><b class="'+(wrong(r,k)?'bad':'strong')+'">'+full[k]+'　'+label[j.decision]+'</b>　<small>'+esc(j.protocol)+(j.replacement?' · 历史补评':'')+(groupChange(r,k)?' · 影响组分':'')+'</small><p>'+esc(j.reason)+'</p>'+(alertFor(r,k)?'<small class="bad">引用告警　'+esc(Object.entries(j.issues).map(([x,n])=>x+' × '+n).join('，'))+'</small>':'')+(evidence?'<details><summary>查看 '+j.evidence.length+' 条引文</summary>'+evidence+'</details>':'<p class="compact">按内容缺失作出判断，未列引文。</p>')+'</div>'}).join('');
+return '<details class="entry" id="'+r.uid+'"><summary><span class="rowhead"><span>'+r.uid+'　'+esc(r.task)+' · '+r.agent+'　'+label[r.reference]+'</span><span>'+chips+'</span></span><br>'+esc(r.title)+'</summary><div class="data"><p><b>原判　</b>'+label[r.original]+'　→　<b>最终　</b>'+label[r.reference]+'　'+({human:'用户原判',assistant:'助手补评',user_confirmed_revision:'用户确认改判'})[r.source]+'</p>'+(r.note?'<p><b>你的备注　</b>'+esc(r.note)+'</p>':'')+(r.reason?'<p><b>复核说明　</b>'+esc(r.reason)+'</p>':'')+'<p class="muted" lang="en">'+esc(r.key)+'　'+esc(r.criterion)+'</p></div>'+detail+'</details>'
+}
+el('rows').innerHTML=data.rows.map(renderRow).join('');
+function filter(){
+ const q=el('query').value.trim().toLowerCase(),who=el('which').value,what=el('kind').value;let n=0;
+ for(const r of data.rows){
+ const ok=(who?[who]:m).some(k=>({all:true,wrong:wrong(r,k),fp:wrong(r,k)&&r.reference==='FAIL',fn:wrong(r,k)&&r.reference==='PASS',flip:groupChange(r,k),warn:alertFor(r,k),changed:r.original!==r.reference})[what])&&[r.uid,r.key,r.task,r.title,r.agent].join(' ').toLowerCase().includes(q);
+ el(r.uid).hidden=!ok;if(ok)n++;
+ }
+ el('found').textContent='显示 '+n+' / 48 项';
+}
+function reset(){el('which').value='';el('kind').value='all';el('query').value='';filter()}
+for(const key of ['which','kind','query'])el(key).addEventListener('input',filter);
+el('reset').onclick=reset;
+function jump(){const id=location.hash.slice(1);if(!data.rows.some(r=>r.uid===id))return;reset();el(id).open=true;el(id).scrollIntoView({block:'start'})}
+window.addEventListener('hashchange',jump);
+document.querySelectorAll('a[href^="#B"]').forEach(a=>a.addEventListener('click',()=>{if(location.hash===a.hash)jump()}));
+filter();jump();
+</script></body></html>

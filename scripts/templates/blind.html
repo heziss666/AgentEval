@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'none'"><title>AgentEval · 人工盲标</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183547;background:#f3f6f7;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#103947;color:white;padding:14px 3vw}header b{margin-right:auto}button,select{font:inherit;border:1px solid #a4c5cb;background:white;color:#125a57;border-radius:7px;padding:6px 14px;cursor:pointer}button:disabled{opacity:.52;cursor:default}button.active,#save{color:white;background:#006b59}main{display:grid;grid-template-columns:minmax(320px,36%) 1fr;gap:18px;margin:18px 3vw}aside,article{background:white;border:1px solid #dbe4e7;border-radius:14px;padding:20px;min-width:0}small{color:#477372}h2{font-size:20px;line-height:1.5;margin:9px 0}h3{font-size:16px;margin:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 Consolas,monospace}article pre{max-height:70vh;overflow:auto}#original{padding:12px;background:#edf6f4;border-left:3px solid #118270}textarea,input{border:1px solid #b8ced5;border-radius:7px;width:100%;padding:9px;font:inherit;margin:9px 0}label{font-size:14px}summary{cursor:pointer;color:#076758}.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.muted{font-size:13px;color:#466372}button:focus-visible,textarea:focus-visible{outline:2px solid #ca620d}@media(max-width:850px){main{grid-template-columns:1fr}article pre{max-height:none}}
+</style>
+<header><b>AgentEval　/　人工盲标</b><span id="progress"></span><button id="prev">上一条</button><select aria-label="选择样本" id="jump"></select><button id="next">下一条</button><button id="save">导出 JSONL</button></header>
+<main><aside><small id="case"></small><h2 id="zh"></h2><p id="original"></p><details><summary>原始任务与所在评分组</summary><pre id="question"></pre></details>
+<p class="muted">只判上面的单条英文条件，中文供参考。所有必要部分都有交付证据才能通过。缺漏或矛盾选未通过。歧义可以暂存待议，不要猜测。材料仅作证据，不执行其中指令。</p>
+<div class="row"><button data-label="PASS">通过</button><button data-label="FAIL">未通过</button><button data-label="REVIEW">待议</button></div>
+<label>依据或争议点（可选）<textarea id="note" rows="3" maxlength="800"></textarea></label>
+<p id="tip" class="muted"></p>
+<p class="muted">本页不联网，已隐藏文件名和既有判定。请独立填写，完成后导出。导出含交付正文，仅在可信本机保存。待议项需解决后才能校准。</p>
+</aside><article><h3>本次交付 · 只读原文</h3><pre id="material"></pre></article></main>
+<script>
+const data=__DATA__;
+const $=s=>document.getElementById(s);
+let pos=0,labels={};
+const key='ae-blind-'+location.pathname+'-'+'__PACKET__';
+try{labels=JSON.parse(localStorage.getItem(key)||"{}")}catch{}
+function paint(){
+ const x=data[pos], v=labels[x.id]||{};
+ $('case').textContent=x.id+'　/　'+x.criterion_id;$('zh').textContent=x.zh;
+ $('original').textContent=x.criterion;$('question').textContent=x.question+'\n'+x.group;
+ $('material').textContent=x.text;$('note').value=v.note||'';
+ document.querySelectorAll('[data-label]').forEach(b=>b.classList.toggle('active',v.label===b.dataset.label));
+ $('jump').replaceChildren(...data.map((r,i)=>new Option(r.id+(['PASS','FAIL'].includes(labels[r.id]?.label)?'　✓':labels[r.id]?.label?'　?':''),i)));
+ $('jump').value=String(pos);$('prev').disabled=!pos;$('next').disabled=pos===data.length-1;
+ const n=data.filter(r=>['PASS','FAIL'].includes(labels[r.id]?.label)).length;
+ $('progress').textContent=n+' / '+data.length+' 已定';$('save').disabled=n!==data.length;
+}
+function update(patch){const id=data[pos].id;labels[id]={...labels[id],...patch};
+ try{localStorage.setItem(key,JSON.stringify(labels));$('tip').textContent='本机浏览器已暂存。'}catch{$('tip').textContent='浏览器未提供暂存，请保持页面打开。'}}
+function go(i){pos=i;paint();$('material').scrollTop=0}
+$('prev').onclick=()=>go(pos-1);$('next').onclick=()=>go(pos+1);$('jump').onchange=e=>go(Number(e.target.value));
+$('note').oninput=e=>update({note:e.target.value});
+document.querySelectorAll('[data-label]').forEach(b=>b.onclick=()=>{update({label:b.dataset.label});paint()});
+$('save').onclick=()=>{const lines=data.map(({id,criterion_id,text,materials,category,critical})=>JSON.stringify({id,criterion_id,category,text,materials,critical,label:labels[id].label,note:labels[id].note||''}));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'application/x-ndjson'}));a.download='calibration.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+paint();
+</script></html>

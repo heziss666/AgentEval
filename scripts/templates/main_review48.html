@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Main 八题 ｜ 48 项中文盲评</title>
+<style>
+:root{--ink:#152f3c;--muted:#526978;--edge:#dae3e6;--green:#08695d;--pale:#ebf6f2;--blue:#174962;--gold:#916010;font:16px/1.68 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:#f3f6f7}
+*{box-sizing:border-box}button,select,textarea,input{font:inherit;color:inherit;background:white;border:1px solid #c9d6dc;border-radius:8px;padding:8px 12px}button,summary{cursor:pointer}button:hover,button:focus-visible{border-color:var(--green);background:var(--pale)}button:disabled{opacity:.4;cursor:default}button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #e2b858;outline-offset:2px}body,h1,h2,h3,p{margin:0}p{overflow-wrap:anywhere;white-space:pre-line}a{color:inherit}button{line-height:1.5}b,strong,h1,h2,h3{font-weight:650}h1{font-size:clamp(21px,1.75vw,27px);letter-spacing:-.02em;line-height:1.46;margin:6px 0 10px}h2{font-size:17px}h3{font-size:15px;line-height:1.55;color:#34596b;margin-bottom:6px}small,.dim{font-size:13px;color:var(--muted)}[hidden]{display:none!important}
+header{background:#113544;color:white}header>div,main{max-width:1460px;margin:0 auto;padding:16px 3vw}header b{color:#a0dcc9;font-size:12px;letter-spacing:.12em}header strong{font-size:19px}header button{font-size:14px;background:#1c4556;border-color:#557381}header button:hover{background:#285367}header .export{background:#f2fbf8;color:#0c5447;border-color:#f2fbf8;font-weight:bold}header .export:hover{background:#ccecdf}.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.grow{flex:1}.status{color:#c4e6dc;font-size:14px}
+main{display:grid;grid-template-columns:218px minmax(0,1fr) 260px;gap:18px;align-items:start;padding-top:22px}
+.panel{background:white;padding:18px;min-width:0;border-radius:14px;border:1px solid var(--edge);box-shadow:0 2px 3px #183c4703}aside{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}progress{height:8px;border:0;accent-color:var(--green);width:100%;display:block;margin:10px 0 16px}progress::-webkit-progress-bar{background:#e2eaee;border-radius:8px}progress::-webkit-progress-value{background:var(--green);border-radius:8px}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.num{padding:4px 0;border-radius:6px;font-size:14px;line-height:1.55;font-variant-numeric:tabular-nums}.num.filled{background:#dbefe9;border-color:#dbefe9;color:#095349}.num.unsure{background:#fff0cd;border-color:#eed7a9;color:#815300}.num[aria-current=true]{background:#18465b;color:white;border-color:#18465b;box-shadow:0 0 0 2px #c1d6e0}.navfoot{margin-top:14px;display:grid;gap:8px}.navfoot button{padding:7px;font-size:14px}.legend{font-size:12px;color:var(--muted);margin-top:14px}.dot{display:inline-block;width:9px;height:9px;background:#84c8b3;border-radius:2px;margin-right:4px}.dot.y{background:#efbf55;margin-left:9px}
+#maincard{padding:22px 25px;margin-bottom:14px}.tag{color:var(--green);font-size:14px;font-weight:650}.bg{font-size:14px;color:#506573;line-height:1.7;margin:0 0 16px}.rule{padding:16px 18px;background:#eaf6f2;border-left:4px solid #138375;border-radius:0 10px 10px 0}.rule small{display:block;color:#096354;font-weight:650;letter-spacing:.05em;margin-bottom:4px}.rule p{font-size:17px;line-height:1.75;font-weight:600;color:#113e37}.guide{margin:13px 0 6px;color:#405e6d;font-size:14px}.guide b{color:var(--ink);margin-right:7px}
+details{font-size:14px;margin-top:9px}details>p{line-height:1.7;padding:10px 12px;border-radius:7px;background:#f3f6f7;white-space:pre-wrap}summary{color:#376275;font-size:13px;line-height:1.7;width:fit-content}summary:hover{color:#09695d}
+#proof{padding:0 24px 18px}#proof>.flex{padding:16px 0 12px}#proof h2{font-size:18px}#evidence article{border-top:1px solid #e0e7ea;padding:15px 0 13px}#evidence article:last-child{padding-bottom:0}.position{color:#64808a;font-size:12px}.link{padding:5px 9px;font-size:13px;color:#174d63}#scope{padding:9px 0 0}
+.originals{border-left:2px solid var(--edge);margin:8px 0 6px;font-size:13px}.source{display:grid;grid-template-columns:48px minmax(0,1fr);gap:7px;line-height:1.68;background:#f4f7f8;margin:4px 0;padding:8px 8px 8px 0}.source>button{background:transparent;border:none;padding:0 4px;align-self:start;color:#12645d}.source p{white-space:pre-wrap;overflow-wrap:anywhere}.source.active{background:#fff3d7}.chip{display:inline-block;max-width:100%;overflow-wrap:anywhere;margin-right:8px}.chip b{color:#2c6274;margin-right:4px}.source i{color:#79560e}#findbar{margin:6px 0}#findbar input,#findbar select{font-size:14px;min-width:0;max-width:100%;flex:1 1 150px}#found{font-size:14px}.name{font-size:13px;color:#476c7b;overflow-wrap:anywhere;margin-top:12px;font-weight:600}#tools{border-top:1px solid var(--edge);padding-top:12px}#pager{margin:12px 0}
+.choices{display:grid;gap:9px;margin:13px 0}.choices button{display:flex;align-items:center;text-align:left;font-weight:600;gap:10px;padding:11px}.choices button span{display:inline-grid;place-items:center;color:#526978;border:1px solid #d6e2e6;border-radius:5px;font-size:12px;width:23px;height:23px;font-weight:500}.choices button[aria-pressed=true]{border-color:#007765;color:#095b4d;box-shadow:inset 0 0 0 1px #007765;background:#e7f5ef}.choices button[aria-pressed=true]:after{content:'✓';margin-left:auto}.choices button[data-label=DISPUTED][aria-pressed=true]{color:#835313;box-shadow:inset 0 0 0 1px #ae7920;border-color:#ae7920;background:#fff5df}
+#note{width:100%;resize:vertical;min-height:88px;font-size:14px;line-height:1.6;margin-top:6px}#next,#back{font-size:14px;margin-top:6px}.primary{background:var(--green);border-color:var(--green);color:white;font-weight:600}.primary:hover{background:#07574c}#saved{font-size:12px;color:var(--green);margin-top:9px}.how{border-top:1px solid var(--edge);margin-top:14px;padding-top:10px}.how p{font-size:13px}#actions .dim{margin-top:8px}#notice{padding:8px 10px;margin-top:10px;background:#ebf6f2;color:var(--green);font-size:14px;border-radius:7px}
+@media(max-width:1120px){main{grid-template-columns: minmax(0,1fr) 245px;gap:14px}#queue{grid-column:1/-1;max-height:none;position:static;padding:12px 16px}#grid{grid-template-columns:repeat(16,1fr);gap:5px}.num{font-size:13px;padding:3px}progress{margin:6px 0 11px}.navfoot{display:flex;margin:9px 0 0}.navfoot button{font-size:12px;padding:4px 9px}.legend{display:none}}
+@media(max-width:760px){main{display:flex;flex-direction:column;gap:12px;padding:12px}main>*{width:100%}header>div{padding:12px 14px;gap:7px}header strong{font-size:16px}header b,header .grow{display:none}header .status{margin-left:auto;font-size:13px}header button{font-size:13px;padding:6px 10px}#queue{order:3}#grid{grid-template-columns:repeat(8,1fr)}.num{padding:7px 0}aside{position:static;max-height:none}.panel,#maincard{padding:16px}#maincard{margin-bottom:12px}#proof{padding:0 16px 14px}.rule{padding:12px}.rule p{font-size:16px}.choices{grid-template-columns:repeat(3,1fr);gap:6px}.choices button{font-size:14px;justify-content:center;padding:11px 3px}.choices button span{display:none}.choices button[aria-pressed=true]:after{margin-left:0}#actions .flex{gap:6px}#note{min-height:58px}.source{grid-template-columns:34px minmax(0,1fr)}}
+
+#maincard{padding:21px 24px 18px}#topic{font-size:14px;color:#176c62;letter-spacing:.035em}
+h1{margin:7px 0 9px;font-size:clamp(21px,1.72vw,27px)}
+#context{font-size:15px;line-height:1.72;margin-bottom:18px;color:#355164}
+#compare{border:1px solid #d7e3e5;border-radius:10px;overflow:hidden;line-height:1.7}
+.pair,.headings{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr)}
+.headings{font-size:14px;font-weight:650;color:#24465a;background:#eef3f6}
+.headings span,.pair>div{padding:13px 15px;min-width:0}
+.headings span{padding-block:9px}
+.headings span+span{background:#e1f2ec;color:#095d52}
+.pair{border-top:1px solid #dce7eb;font-size:15.5px}
+.pair>div+div{border-left:1px solid #dce7eb;background:#f6fbf9}
+.pair strong{font-weight:650;color:#144961}
+.pair p{white-space:pre-wrap;overflow-wrap:anywhere}
+.pair .actual{background:#f6fbf9;color:#173834}
+.pair .actual strong{color:#075e52}
+.pair details{margin:7px 0 0}
+.pair summary{color:#53727d;max-width:100%;font-size:12px}
+.pair .source{display:block;padding:8px;font-size:13px}
+.pair .source>button{border:1px solid #92b8ba;border-radius:5px;font-size:12px;margin-bottom:5px}
+.pair .name{font-size:12px;color:#476374}
+.pair:has(.evidence-detail[open]){grid-template-columns:minmax(0,1fr)}
+.pair:has(.evidence-detail[open])>div+div{border-left:none}
+.tipbox{padding:13px 15px;border-radius:9px;background:#fcf7eb;color:#574622;font-size:14.5px;line-height:1.7;margin:14px 0 8px}
+.tipbox b{color:#865414;margin-right:9px}
+#extras{display:flex;gap:13px;align-items:center;flex-wrap:wrap;margin-top:14px}
+#extras .link{color:#235264;padding:5px 10px;font-size:13px}
+#extras small{font-size:12.5px}
+#tools{margin-top:16px}
+#saved{overflow-wrap:anywhere}
+#jump{display:flex;gap:5px;flex-wrap:wrap;padding-top:9px}
+#jump button{padding:3px 6px;min-width:31px;color:#76500c;background:#fff6de;font-size:13px;border:1px solid #ede1c1}
+#jump button[aria-current=true]{background:#153b50;color:white;border-color:#153b50}
+#unsure{background:#fff9ec;color:#715323;border-color:#ebdeba}
+#back,#next{min-height:42px}
+#count{font-weight:650}
+#restore{font-size:14px}
+#actions .choices button[aria-pressed=true]{background:#e0f5ef}
+.sidecap{display:none}
+#note{min-height:78px}
+#runs{font-size:12px;margin-top:9px;color:#526978}
+@media(min-width:1121px) and (max-height:820px){#queue{padding:12px 14px}#grid{gap:4px}.num{font-size:13px;padding:3px 0}.navfoot{margin-top:8px}.legend{margin-top:7px}}
+@media(max-width:1120px){#jump{gap:7px;padding-top:0;display:inline-flex}#runs{display:none}.navfoot{align-items:center;flex-wrap:wrap}}
+@media(max-width:760px){#maincard{padding:15px}#context{font-size:14px;margin-bottom:14px}.headings{display:none}.sidecap{display:block;font-weight:650;color:#476675;font-size:13px;margin-bottom:4px}.actual .sidecap{color:#0a6b5f}.pair{display:block;font-size:15px;border-top-width:3px}.pair:first-child{border-top:0}.pair>div{padding:10px 12px}.pair>div+div{border-left:0;border-top:1px solid #e0e9e6}.tipbox{font-size:14px}.navfoot{flex-wrap:wrap}.pair .source{overflow-wrap:anywhere}#jump{flex-basis:100%;display:grid;grid-template-columns:repeat(8,minmax(0,1fr))}#jump button{min-width:0}header .flex{gap:8px}.panel{max-width:100%}}
+@media(max-width:760px){
+header>.flex{display:grid;grid-template-columns:1fr auto;align-items:center}
+header strong{font-size:16px}
+#status{justify-self:end;margin:auto 0}
+#restore,#download{font-size:13px;padding:6px 11px;justify-self:start}
+#download{justify-self:end}
+h1{font-size:20px;text-wrap:balance}
+}
+</style></head>
+<body>
+<header><div class="flex"><b>AGENTEVAL　/　MAIN</b><strong>八题盲评 · 中文对照</strong><span class="grow"></span><span class="status" id="status"></span><button id="restore">导入进度</button><input id="upload" type="file" accept=".json" hidden><button id="download" class="export">导出进度 ↓</button></div></header>
+<main>
+<aside class="panel" id="queue">
+<div class="flex"><h2 class="grow">评审进度</h2><small id="count"></small></div><progress id="progress" max="48" value="0"></progress>
+<div id="grid"></div>
+<div class="legend"><i class="dot"></i>已判断<i class="dot y"></i>不确定</div>
+<div class="navfoot"><button id="todo">下一个未评项</button><button id="unsure">下一项不确定</button><div id="jump"></div></div><p id="runs"></p>
+</aside>
+<div id="reading">
+<section class="panel" id="maincard">
+<div class="tag" id="topic"></div><h1 id="title"></h1><p class="bg" id="context"></p>
+<div id="compare" aria-label="逐行对照评分要求与交付内容">
+<div class="headings" aria-hidden="true"><span>原标准要求什么</span><span>这份交付写了什么</span></div>
+<div id="pairs"></div></div>
+<div class="tipbox"><b>判断时看这里</b><span id="tip"></span></div>
+<div id="extras"><button class="link" id="switch">查阅全部交付</button><small>交付内容为中文摘译，可逐行展开原文。</small></div>
+<details><summary>原始评分条件（英文）</summary><p id="original" lang="en"></p></details>
+<details><summary>整道任务的原文（英文）</summary><p id="task" lang="en"></p></details>
+<div id="tools" hidden>
+<p class="dim">可搜索这份交付的全部已提取原文，包括最终回复、表格、公式和报告。点击行号查看前后文。</p>
+<div id="findbar" class="flex"><select id="files" aria-label="文件"></select><input type="search" id="term" placeholder="输入英文、数字或公式"><button id="clear" class="link">清空</button></div>
+<div id="summary" class="dim"></div><div id="found"></div>
+<div id="pager" class="flex"><button id="prev" class="link">上一页</button><span class="grow dim" id="page"></span><button id="more" class="link">下一页</button></div>
+<button id="return" class="link">返回中文对照</button></div>
+</section>
+</div>
+<aside class="panel" id="actions">
+<div class="flex"><h2 class="grow">你的判断</h2><button id="reset" class="link">清除选择</button></div>
+<p class="dim">逐行对照，只给这一项做一次判断。</p>
+<div class="choices"><button data-label="PASS"><span>1</span>符合</button><button data-label="FAIL"><span>2</span>不符合</button><button data-label="DISPUTED"><span>3</span>不确定</button></div>
+<label for="note" class="dim">备注（选填）</label><textarea maxlength="3000" id="note" placeholder="可记录你的理由或疑问"></textarea>
+<div class="flex"><button id="back">上一项</button><button class="primary grow" id="next">下一项 →</button></div>
+<div id="saved" role="status"></div><p id="notice" hidden></p>
+<details class="how"><summary>评审和保存说明</summary><p>共 48 项，来自 8 道原题的 16 份交付。同一道题会出现多次，请按本页材料独立判断。
+
+满足本项所要求的内容，选“符合”。明确写错或核实后确认遗漏，选“不符合”。材料不足或标准有歧义，选“不确定”。如果标准特别规定了文件、字段或用词，请结合原文判断。
+
+按 1、2、3 选择，方向键切换。不确定也算已评。进度保存在当前浏览器，换浏览器前请导出进度。全部评完后导出评审结果 JSON，发回对话即可。</p></details>
+</aside></main>
+<script type="application/json" id="data">__CARDS_48__</script>
+<script type="application/json" id="resume">__RESUME_48__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const D=JSON.parse($("data").textContent), N=D.items.length,resume=JSON.parse($("resume").textContent),storageKey="main-review-plain-"+D.batch+(resume?"-personal":"-blank");
+const make=(tag,text,cls)=>{const n=document.createElement(tag); if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+let pos=0,answers={},page=0,target=null;
+const item=()=>D.items[pos],material=()=>D.materials[item().material],answer=()=>answers[item().uid]||{label:"",note:""};
+const labels=["PASS","FAIL","DISPUTED"],choices=[...document.querySelectorAll("[data-label]")];
+const completed=()=>D.items.filter(x=>answers[x.uid]?.label).length;
+function serialize(){return JSON.stringify({batch:D.batch,answers,position:pos},null,2)}
+function validate(obj){
+ if(obj?.batch!==D.batch||!obj.answers||typeof obj.answers!=="object"||Array.isArray(obj.answers))throw Error();
+ const a={};
+ for(const [id,r] of Object.entries(obj.answers)){
+ if(!D.items.some(i=>i.uid===id)||!["",...labels].includes(r?.label)||typeof r.note!=="string"||r.note.length>3000)throw Error();
+ a[id]={label:r.label,note:r.note}
+ }
+ return {answers:a,position:Number.isInteger(obj.position)&&obj.position>=0&&obj.position<N?obj.position:0}
+}
+function persist(){
+ try{localStorage.setItem(storageKey,serialize());$("saved").textContent="已在此浏览器保存进度"}
+ catch{$("saved").textContent="浏览器无法保存，请及时导出进度。";$("saved").style.color="#a14e0c"}
+}
+function update(patch){answers[item().uid]={...answer(),...patch};persist();refresh()}
+function refresh(){
+ const n=completed(),u=D.items.filter(x=>answers[x.uid]?.label==="DISPUTED").length;
+ $("count").textContent=n+" / "+N;$("progress").value=n;
+ $("status").textContent=n===N?"全部已评":"已评 "+n+" / "+N;
+ $("download").textContent=n===N?"导出评审结果 ↓":"导出进度 ↓";
+ $("grid").replaceChildren();
+ D.items.forEach((x,i)=>{
+ let label=answers[x.uid]?.label,b=make("button",x.uid.slice(1),"num"+(label==="DISPUTED"?" unsure":label?" filled":""));
+ b.title=x.title;b.setAttribute("aria-label",x.uid+" "+x.title);b.setAttribute("aria-current",String(i===pos));b.onclick=()=>go(i);$("grid").append(b)
+ });
+ choices.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.label===answer().label)));
+ $("back").disabled=pos===0;$("next").textContent=pos<N-1?"下一项 →":n===N?"导出评审结果":"查看未评项";
+ $("todo").disabled=n===N;$("unsure").disabled=!u;$("unsure").textContent="回看不确定项（"+u+"）";
+ $("jump").replaceChildren();
+ D.items.forEach((x,i)=>{
+   if(answers[x.uid]?.label==="DISPUTED"){
+     const link=make("button",x.uid.slice(1));link.title=x.title;link.onclick=()=>go(i);
+     link.setAttribute("aria-current",String(pos===i));link.setAttribute("aria-label","回看 "+x.uid+" "+x.title);$("jump").append(link)
+   }
+ });
+ $("jump").hidden=!u;
+ $("runs").textContent="还有 "+(N-n)+" 项未评。"+(u?"点击浅黄色编号可回看。":"");
+ $("notice").hidden=n!==N;$("notice").textContent="48 项已评完，其中 "+u+" 项不确定。请导出评审结果。";
+}
+function column(n){let s="";while(n){n--;s=String.fromCharCode(65+n%26)+s;n=Math.floor(n/26)}return s}
+function makeLine(f,n,line){
+ let node=make("div",null,"source"),b=make("button",n),body=make("div");
+ b.title="查看此行及上下文";b.onclick=()=>view(f,n);node.append(b,body);
+ let v=null;
+ if(/^[\[{]/.test(line))try{v=JSON.parse(line)}catch{}
+ if(!v||typeof v!=="object"){body.append(make("p",line));return node}
+ let fields=Array.isArray(v)?v.slice(1).map((value,i)=>[column(i+1)+v[0],value]):Object.entries(v);
+ for(const [key,val] of fields){
+  if(val===null)continue;
+  const cell=make("span",null,"chip");cell.append(make("b",key));
+  if(typeof val==="object"&&val.formula){cell.append(document.createTextNode(val.formula));if(val.cache!=null)cell.append(make("i"," → "+val.cache))}
+  else cell.append(document.createTextNode(typeof val==="object"?JSON.stringify(val):String(val)));
+  body.append(cell);
+ }
+ let raw=make("details");raw.append(make("summary","原始记录"),make("p",line));body.append(raw);return node
+}
+function textWithNumbers(text){
+ const p=make("p");
+ for(const part of text.split(/(\d[\d,]*(?:\.\d+)?%?)/g)){
+   if(part)p.append(/^\d/.test(part)?make("strong",part):document.createTextNode(part))
+ }
+ return p
+}
+function compare(){
+ const pairs=$("pairs");pairs.replaceChildren();
+ for(let pair of item().pairs){
+  const row=make("div",null,"pair"),left=make("div",null,"expected"),right=make("div",null,"actual");
+  left.append(make("span","原标准要求什么","sidecap"),textWithNumbers(pair.rule));
+  right.append(make("span","这份交付写了什么","sidecap"),textWithNumbers(pair.actual));
+  const detail=make("details",null,"evidence-detail");
+  detail.append(make("summary","查看这行的交付原文"));
+  for(let ref of pair.refs){
+   const src=material().files[ref.file];
+   detail.append(make("div",src.name+" · 点击行号查看上下文","name"));
+   for(let n of ref.lines){
+     const raw=makeLine(ref.file,n,src.lines[n-1]);raw.querySelector("button").textContent="第 "+n+" 行";
+     detail.append(raw)
+   }
+  }
+  right.append(detail);row.append(left,right);pairs.append(row)
+ }
+}
+const size=20;
+function search(){
+ let term=$("term").value.toLowerCase().trim(),file=$("files").value;
+ let all=[];
+ material().files.forEach((f,i)=>{
+  if(file!==""&&Number(file)!==i)return;
+  f.lines.forEach((line,j)=>{if(line.trim()&&(!term||line.toLowerCase().includes(term)))all.push([i,j+1,line])})
+ });
+ if(target!==null){
+  const j=all.findIndex(([f,n])=>target[0]===f&&target[1]===n);
+  if(j>=0)page=Math.floor(j/size);
+ }
+ const pages=Math.max(1,Math.ceil(all.length/size));page=Math.max(0,Math.min(page,pages-1));
+ $("summary").textContent=all.length?("共 "+all.length+" 行"):"未找到匹配的文字。可换一个关键词或查看其他文件。";
+ $("found").replaceChildren();
+ let last=-1,focus;
+ for(let [f,n,s] of all.slice(page*size,page*size+size)){
+  if(last!==f){$("found").append(make("div",material().files[f].name,"name"));last=f}
+  let row=makeLine(f,n,s);
+  if(target&&f===target[0]&&n===target[1]){row.classList.add("active");focus=row}
+  $("found").append(row)
+ }
+ $("pager").hidden=pages===1;$("page").textContent=(page+1)+" / "+pages;
+ $("prev").disabled=page===0;$("more").disabled=page===pages-1;
+ if(focus)focus.scrollIntoView({block:"center"})
+}
+function toggle(full){
+ $("tools").hidden=!full;
+ $("switch").textContent=full?"返回中文对照":"查阅全部交付";
+}
+function view(f,n){
+ toggle(true);target=n?[f,n]:null;page=0;$("term").value="";$("files").value=f==null?"":String(f);search();
+ if(!n)$("tools").scrollIntoView()
+}
+function go(i,save=true){
+ pos=i;
+ let x=item(),m=material();
+ $("topic").textContent="第 "+(pos+1)+" 项  /  "+N+"　·　"+m.topic;
+ for(let k of ["title","context","tip","original"])$(k).textContent=x[k];
+ $("task").textContent=m.prompt;
+ document.querySelectorAll("#maincard details").forEach(e=>e.open=false);
+ $("note").value=answer().note;
+ $("files").replaceChildren(new Option("所有文件",""));m.files.forEach((f,j)=>$("files").add(new Option(f.name,String(j))));
+ $("term").value="";target=null;page=0;$("found").replaceChildren();
+ toggle(false);compare();refresh();
+ if(save)persist();window.scrollTo(0,0)
+}
+function seek(check){for(let i=1;i<=N;i++){let j=(pos+i)%N;if(check(answers[D.items[j].uid]?.label))return go(j)}}
+function download(){
+ const a=make("a");a.href=URL.createObjectURL(new Blob([serialize()],{type:"application/json"}));
+ a.download="Main八题-48项中文对照-"+(completed()===N?"评审结果":"进度备份")+".json";
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)
+}
+$("download").onclick=download;$("restore").onclick=()=>$("upload").click();
+$("upload").onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{
+  if(file.size>2500000)throw Error();
+  const incoming=validate(JSON.parse((await file.text()).replace(/^\uFEFF/,"")));
+  if(Object.keys(answers).length&&!confirm("导入后会替换当前进度。若要保留，可先取消，导出当前进度后再导入。继续吗？"))return;
+  answers=incoming.answers;go(incoming.position)
+ }catch{alert("文件格式或批次不匹配。当前进度未改动，请导入这次 48 项盲评的 JSON 文件。")}
+ finally{e.target.value=""}
+};
+$("todo").onclick=()=>seek(v=>!v);$("unsure").onclick=()=>seek(v=>v==="DISPUTED");
+choices.forEach(b=>b.onclick=()=>update({label:b.dataset.label}));
+$("reset").onclick=()=>update({label:""});
+$("note").oninput=e=>{answers[item().uid]={...answer(),note:e.target.value};persist()};
+$("back").onclick=()=>go(Math.max(0,pos-1));$("next").onclick=()=>pos<N-1?go(pos+1):completed()===N?download():seek(v=>!v);
+$("switch").onclick=()=>$("tools").hidden?view():toggle(false);
+$("return").onclick=()=>{toggle(false);$("maincard").scrollIntoView()};
+$("term").oninput=$("files").onchange=()=>{page=0;target=null;search()};
+$("clear").onclick=()=>view();
+for(let k of ["prev","more"])$(k).onclick=()=>{page+=k==="prev"?-1:1;target=null;search();$("findbar").scrollIntoView()};
+document.addEventListener("keydown",e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.isComposing||e.repeat||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))return;
+ if(["1","2","3"].includes(e.key))choices[Number(e.key)-1].click();
+ if(e.key==="ArrowRight"&&pos<N-1)go(pos+1);
+ if(e.key==="ArrowLeft"&&pos>0)go(pos-1)
+});
+if(resume){
+ const v=validate(resume);answers=v.answers;pos=v.position;
+ $("saved").textContent="已带入备份中的 "+completed()+" 项选择和备注"
+}
+try{
+ let stored=localStorage.getItem(storageKey);
+ if(stored){let v=validate(JSON.parse(stored));answers=v.answers;pos=v.position;$("saved").textContent="已恢复上次进度"}
+}catch{$("saved").textContent="无法读取浏览器进度，请及时导出备份。"}
+go(pos,false);
+</script></body></html>

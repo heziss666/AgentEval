@@ -1,0 +1,211 @@
+## Proposed April entries|建议在 4 月入账的分录
+### Items Matched With No Dollar Adjustment|金额匹配、无需调整的交易
+BROOKLYN BOROUGH COMMAND / 1 JANUARY 2018 / 00:00–00:30|布鲁克林分区指挥部 · 2018 年 1 月 1 日零时至零时三十分
+incident 1800103560140050 is classified as Tier 1 and its assignment assessment is 'adequate', which explicitly does not recommend downgrading.|事件 1800103560140050 列为最高优先级，派遣评为“足够”，明确没有建议降级。
+incident 1800103560140050 is classified as Tier 1 and its current assignment assessment is 'adequate', which does not recommend downgrading.|事件 1800103560140050 为一级，当前派遣评为“足够”，没有建议降级。
+A013 Jessica Moore|申请人 A013 · Jessica Moore
+PRIORITY FINDING 1|第一项重点发现
+Seven candidates are in roles requiring a license. Three hold an accepted, Active license on paper (A001, A002, A012); four do not meet the requirement as recorded (A007, A010, A016, A018). Because the License Types tab marks all license types as requiring verification, the three “met” candidates remain open in the tracker until primary-source verification is documented.|七人申请的岗位要求执照。按书面记录，A001、A002、A012 持有获认可且有效的执照，A007、A010、A016、A018 不满足记录中的要求。执照类型表要求每种执照都须核验，所以前三人的状态虽为“符合”，在取得发证来源核验记录前仍须继续跟踪。
+No unresolved offer exceptions; no unverified start dates; overtime reporting in place for the five high-risk roles.|录用例外全部处理完毕，入职日期均已核实，五类高风险岗位已开始报告加班情况。
+Attrition in the five high-risk roles|五类高风险岗位的离职情况
+Track process and outcome metrics for six weeks (outreach response, meeting attendance, referral completion, missing-work submission, attendance, and projected-grade change), disaggregated only by available field (year/major) until voluntary equity data are collected.|连续六周跟踪联络回复、面谈出席、完成转介、补交作业、出勤和预计成绩变化。在自愿提供的公平性数据收集完成前，仅按现有年级和专业分组。
+Completed September 10|9 月 10 日已完成
+Completed September 27|9 月 27 日已完成
+Due October 18|10 月 18 日截止
+Completed October 15|10 月 15 日已完成
+Due November 5|11 月 5 日截止
+Due December 6|12 月 6 日截止
+Treated pending/missing at Oct 21.|在 10 月 21 日按待处理或缺交记录处理。
+Use post-midterm checkpoint (any visit by Oct 21).|使用期中后的检查时点，计入截至 10 月 21 日的任何到访。
+Six additional attendance flags, but all six already meet another criterion; risk points rise for those students.|新增六项出勤预警，六名学生均已触发其他条件，风险分因此提高。
+STU2024026 — Jacob Sanchez (English, Year 1)|STU2024026 · Jacob Sanchez（英语专业一年级）
+**Last updated:** March 2024|最后更新于 2024 年 3 月
+### Appendix — Key query results used|附录 · 分析采用的关键查询结果
+SUPPORT NOTE   /   OUTREACH MANAGER                                                             SEPTEMBER 12, 2024|外联经理支持说明 · 2024 年 9 月 12 日
+STAFF QUICK START   /   SPREADSHEET REFRESHER                                                   SEPTEMBER 12, 2024|员工速查指南 · 电子表格复习 · 2024 年 9 月 12 日
+**Review date** August 15, 2025|评审日期为 2025 年 8 月 15 日
+**Market review period** January 3, 2022 – December 31, 2024|市场回顾区间为 2022 年 1 月 3 日至 2024 年 12 月 31 日
+Prepared / Submitted Purchasing Agent Date: January 31, 2025|采购专员编制并提交于 2025 年 1 月 31 日
+first delivery occurs by mid-February.|首批最迟于 2 月中旬交货。
+eight small tables at no|八张小桌，不收取……（跨行，见下文）
+**Retirement-income review — positioning as of 12/29/2023**|退休收入评审 · 截至 2023 年 12 月 29 日的配置
+- Eighteen enrolled students had at least one banked score among the first three TMAs.|在读学生中有 18 人在前三次导师评分作业中至少沿用了一次既往成绩。
+### Find pets by tags|按标签查找宠物
+### Breaking changes at a glance|不兼容变更一览
+Last reviewed: August 12, 2024  |上次评审为 2024 年 8 月 12 日
+Next scheduled review: August 12, 2025|下次计划评审为 2025 年 8 月 12 日
+SOP v2.1; ten documented issues|标准作业程序第 2.1 版，已记录十处问题
+Four caveats that are material to execution|影响执行的四点注意事项
+$6,787 DEAD INVENTORY AT COST|按成本计算的呆滞库存为 6,787 美元
+adds viewer|新增只读查看者
+owner, admin, member|所有者、管理员、成员
+Document extract; verify unspecified behavior with engineering|记录规范摘录，并向工程团队核实未指明的行为
+pagination explicitly unsupported|明确不支持分页
+both query parameters defined; defaults unspecified|已定义两个查询参数，未指定默认值
+DATE|日期
+Date|日期
+CODE|交易代码
+OTHER PARTY|交易对方
+TRANSACTION DETAILS|交易说明
+MONEY OUT|支出
+MONEY IN|收入
+BALANCE|余额
+Details|交易摘要
+Ref|凭证或交易参考号
+Account|会计科目
+Money In|收入
+Money Out|支出
+Bank Balance|公司账簿中的银行存款余额
+Bank reconciliation|银行余额调节
+Balance|余额
+Ending bank balance|银行期末余额
+Adjusted bank balance|调节后银行余额
+Adjusted book balance|调节后账面余额
+Ending book balance|账簿期末余额
+Unresolved difference|尚未查清的差额
+Bank side|银行一侧
+Book side|账簿一侧
+Account name|科目名称
+As of April 30, 2012|截至 2012 年 4 月 30 日
+Timing difference|时间差异
+Outstanding check|未兑现支票
+Bank fee|银行手续费
+Office Supplies|办公用品
+Marketing|营销费用
+Amount|金额
+Description|说明
+Application_id|申请编号
+Applicant_Name|申请机构
+City|城市
+Region|地区
+Project_Title|项目名称
+Summary|摘要
+code_module|课程代码
+code_presentation|开课学期
+id_assessment|考核编号
+assessment_type|考核类型
+date|截止日（开课后天数）
+weight|成绩权重
+id_student|学号
+date_submitted|提交日（开课后天数）
+is_banked|是否沿用既往成绩
+score|得分
+gender|性别
+region|地区
+highest_education|最高学历
+imd_band|地区贫困程度分档
+age_band|年龄段
+num_of_prev_attempts|此前修读次数
+studied_credits|修读学分
+disability|是否申报残障
+final_result|期末结果
+date_registration|注册日
+date_unregistration|退课日
+Pass|通过
+Fail|未通过
+Withdrawn|已退课
+Distinction|优秀
+Deliverables|交付成果
+Executive Summary|管理摘要
+Quantity Takeoff|工程量计算
+Unit Cost Analysis|单价分析
+Reinforcement Verification|钢筋核验
+Detailed Estimate|分项估价
+Item|项目
+Unit|单位
+Local $|当地单价（美元）
+Low bidder $|最低投标人单价（美元）
+Second bidder $|次低投标人单价（美元）
+Local vs low|当地单价相对最低标的差异
+Adopted $|采用单价（美元）
+Contingency|预备费率
+WSDOT item|交通厅投标清单项
+Selection rationale|选价理由
+Quantity|数量
+Rate $|单价（美元）
+Base $|基本金额（美元）
+Contingency %|预备费率
+Contingency $|预备费（美元）
+Total $|合计（美元）
+Basis|计算依据
+lb|磅（lb）
+LB|磅（LB）
+Item / element|项目或构件
+Calculation / basis|计算及依据
+Spec allowance|规范给定数量
+Source / note|来源或备注
+Spec|规范
+Bar schedule 4,006.91 lb + 5% waste/lap|钢筋明细表 4,006.91 磅，再加 5% 损耗和搭接量
+Verify worksheet; excludes precast factory steel|见复核工作表，已剔除预制件的厂内配筋
+Reinforcing Steel (Epoxy Coated)|环氧涂层钢筋
+F. Reinforcing Steel|F. 钢筋工程
+Reinforcing Steel, Epoxy-Coated, Grade 60|60 级环氧涂层钢筋
+Cast-in-place schedule 4,006.91 lb + 5% waste/lap = 4,207.25 lb; priced at 4,207.28 lb. Local $1.70/lb; excludes precast factory steel.|现浇钢筋明细为 4,006.91 磅，加 5% 损耗和搭接量得 4,207.25 磅。计价采用 4,207.28 磅和当地每磅 1.70 美元的单价，剔除预制件的厂内配筋。
+Item No.|项目编号
+Base Amount|基本金额
+Total Amount|合计金额
+Cont. %|预备费率
+Pricing Basis / Validation|计价依据与验证
+Unit Cost|单价
+ft|英尺（ft）
+Risk matrix|风险矩阵
+Inputs|输入数据
+Monitoring|观察名单
+Criteria|评定条件
+Data quality|数据质量
+Student ID|学号
+Student|学生
+Attendance %|出勤率
+Completion %|完成率
+Participation /10|参与度（满分 10 分）
+Current projection %|当前预计成绩百分比
+Midterm %|期中考试得分率
+Missing|缺交
+Late work|迟交
+Visits|答疑到访次数
+Donors|捐赠人
+Notes|备注
+Gifts|捐款
+Staff/Volunteer Donor|员工或志愿者兼捐赠人
+Above Range|超过薪资区间上限
+Within Range|在薪资区间内
+Inside the band on the high side|处于薪资范围内，接近上限
+Outside the band on the high side|超出薪资区间上限
+Other|其他
+Education field|专业领域
+Field Met|专业是否符合要求
+Reconciliation|对账
+Discrepancies|差异明细
+AP Reconciliation|应付账款对账
+Journal Entries|会计分录
+Schedule C Summary|附表 C 汇总
+Capital costs|资本成本
+Discounted vendor subtotal|供应商折后小计
+Tax on discounted subtotal|按折后小计计算的税额
+Contingency per budget policy|依预算政策计提预备费
+Shipping|运费
+Facility and project costs|设施和项目费用
+Factor|指标
+Weight|权重
+Raw metric|原始指标
+Data source|数据来源
+On-time delivery|准时交付
+Order accuracy|订单准确率
+Lead time vs contract|实际交期对合同交期
+Quality issue rate|质量问题率
+YoY spend trend|采购支出同比趋势
+Workbook cells by sheet and address. Formula caches, if present, are unverified.|按工作表和单元格地址列出内容。保存的公式计算值未经重新核算。
+Yes|是
+No|否
+Met|符合
+Not met|不符合
+None Required|无需提供
+Not required|无需提供
+not recorded|未记录
+adequate|足够
+should be increased|应增派
+monitor for possible downgrade|观察是否可以降级
+hold|持有
+increase|增持
+reduce|减持
+**Reconciliation check:** Adjusted bank balance **$1,881.50** = adjusted book balance **$1,881.50**.|核对结果为调节后银行余额与调节后账面余额相等，均为 1,881.50 美元。

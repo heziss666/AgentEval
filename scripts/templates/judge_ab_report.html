@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>AgentEval · Judge 提示词对照</title>
+<style>
+:root{--ink:#142e3a;--dim:#47616e;--paper:#fff;--line:#d9e3e4;--teal:#016961;--accent:#8ef2dc;--wash:#eff5f5}
+*{box-sizing:border-box}body{margin:auto;color:var(--ink);background:#f3f6f6;font:15px/1.68 "Microsoft YaHei UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:22px 3vw;max-width:1240px}
+header,section{padding:24px 30px;margin:14px 0;background:white;border:1px solid var(--line);border-radius:15px}
+header{background:#103442;color:white;border:0;padding-top:28px}header b{font-size:13px;letter-spacing:1.5px;color:var(--accent)}
+header p{color:#cde1e5;margin:5px 0}nav{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}h1{font-size:30px;margin:9px 0 0}h2{font-size:21px;margin:2px 0 10px}h3{font-size:17px;margin:6px 0}p{margin:7px 0 12px}small,.muted{font-size:14px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid>div{padding:15px 18px;background:var(--wash);border-radius:12px}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:13px;color:var(--dim);font-weight:500}
+.scroll{overflow:auto;margin:10px 0 14px}summary,button,select{cursor:pointer;font:inherit}button,select{border:1px solid #b9cccc;border-radius:7px;padding:6px 13px;margin:4px 3px 4px 0;background:white;color:var(--ink)}
+button:hover,summary:hover{background:#eaf6f3}button.on{background:var(--teal);border-color:var(--teal);color:white}
+summary{list-style:none;padding:12px 4px}details{border-top:1px solid var(--line)}details[open]>summary{background:#edf6f4}
+summary:before{content:'＋';font-weight:bold;color:var(--teal);margin-right:6px}details[open]>summary:before{content:'−'}
+summary.sample:before{display:none}.sample{display:grid;grid-template-columns:58px minmax(135px,1fr) 84px 128px 128px;gap:10px;align-items:center}.sample span{text-align:center}
+.tag{font-size:13px;border-radius:5px;background:#edf0f3;padding:3px 6px;display:inline-block;min-width:47px;text-align:center;font-weight:600}
+.good{color:#006055;background:#d8f4ea}.bad{color:#993a14;background:#ffe6d7}.ref{display:block;margin-top:7px;font-size:13px;line-height:1.6;color:#2a5664}
+pre{font:13px/1.65 Consolas,monospace;white-space:pre-wrap;background:var(--wash);padding:13px;border-radius:8px}article{padding:9px 0 17px;overflow-wrap:anywhere}li{margin:6px 0}ul{margin:9px 0;padding-left:20px}
+.kicker{font-size:13px;font-weight:bold;color:var(--teal);letter-spacing:1px}strong{color:var(--teal)}
+#context td:first-child{white-space:normal}.heading{font-size:13px;color:var(--dim);padding:12px 4px 6px}.count{font-size:13px;margin-left:6px;color:var(--dim)}
+@media(max-width:750px){body{padding:7px;font-size:14px}section,header{padding:16px 13px}h1{font-size:23px}.grid{grid-template-columns:100%;gap:10px}.grid>div{padding:12px}td,th{padding:7px 5px}.sample{grid-template-columns:42px 1fr 56px;gap:5px}.sample span:nth-child(n+4){grid-column:span 1}.sample span:nth-child(4){grid-column:1/3}.sample span:nth-child(5){grid-column:3;justify-self:end}.sample span:nth-child(n+4){display:flex;align-items:center;justify-content:center}.tag{min-width:36px;font-size:11px;padding:2px 3px}.sample span:nth-child(4){justify-self:start}.heading span:nth-child(5){white-space:nowrap}}
+</style></head>
+<body><header><b>AGENTEVAL　/　JUDGE 实验　02</b><h1>改写评分提示词，哪些错误消失了？</h1>
+<p>每次只判一个条件。A 沿用原提示词，B 增加对阈值、有效证据、数据对应关系和结论的检查。点击样本可核对原文与两版判定。</p></header>
+<section><div class="kicker">01　整体结果</div><h2>原样本与新样本分开看</h2>
+<div class="scroll"><table><thead><tr><th>样本</th><th>模型</th><th>符合预期 A → B</th><th>正反均对</th><th>修复 / 退步</th><th>引用覆盖</th><th>总 Token 变化</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p class="muted">正反均对要求同一个条件的两份交付都判对。引用覆盖只检查是否引全预先选定的核查行，不能证明推理正确。原样本沿用上次 A 版结果，新样本按相反顺序交错测试 A、B。两组均未独立人工盲标。</p>
+<p><b>建议保留 A 作为默认提示词。</b> 两款模型在新样本上的判定均未改变。Kimi 的 A 版已判对这 10 个样本，能观察到的是预设行覆盖变化。Qwen 两版都只放行了 5 个正例中的 1 个，另 5 个反例均判对。以下编号可直接跳到样本。</p>
+<div id="findings" class="grid"></div>
+<h3>H12　正确数字出现在被排除的统计中</h3>
+<p>正式统计是新增 304、减少 138。排除在结论之外的敏感性分析是新增 303、减少 137。两者净增都是 166。评分项要求新增 303、减少 137，因此仅凭净增量或第二组数字不能得分。</p>
+<p id="repeat"></p><details><summary>Kimi 补测的判定与理由</summary><div id="reasons"></div></details></section>
+<section><div class="kicker">02　故障定位</div><h2>外部要求会不会影响单项判定？</h2>
+<p>对 Qwen 额外运行 16 个请求，沿用 A 版提示词。每种设置均保留目标条件和交付，分别开关原题全文、评分组说明。它们不计入上表。</p>
+<div class="scroll"><table><thead><tr><th>提供的背景</th><th>N09 字段齐</th><th>N10 缺邮编</th><th>N03 保持</th><th>N04 监测降级</th></tr></thead><tbody id="context"></tbody></table></div>
+<p><b>在 N09 上，两个背景同时出现时才发生误拒。</b> 去掉题面或评分组说明，Qwen 均恢复正确判定，并继续拒绝 N10。N03 在四种设置下都未通过，缩短背景的做法不能消除所有错误。这是对特定样本的探索，不建议据此全局删除背景。</p>
+<div id="interpret"></div><details><summary>逐项查看上下文对照的判定理由</summary><div id="ctxRows"></div></details>
+<h3>还需复核的两种行为</h3>
+<ul><li><button data-go="N03">N03</button> Qwen 新版理由末尾写着 “Hence PASS.”，结构化字段却返回 FAIL。实际评分读的是字段。两者冲突时应提示复核，不能从理由里截取最后一个英文单词自动改分。</li>
+<li><button data-go="H15">H15</button> Qwen 在两版中都识别了三类变更，仍以缺少第四类为由拒绝通过。此处可以用明确的类别清单和计数来核对“至少三类”是否得到正确执行。</li></ul></section>
+<section><div class="kicker">03　维度与样本</div>
+<nav><h2>具体错在哪里</h2><div><button id="holdout" class="on">新样本 · 10</button><button id="dev">原样本 · 20</button></div></nav>
+<div class="scroll"><table><thead><tr><th>主维度</th><th>Kimi A → B</th><th>Qwen A → B</th><th>样本号</th></tr></thead><tbody id="dims"></tbody></table></div>
+<select id="filter" aria-label="筛选样本"><option value="all">所有样本</option><option value="fix">至少一个修复</option><option value="loss">至少一个退步</option><option value="stuck">两版持续出错</option><option value="diff">新版两模型分歧</option></select>
+<select id="dim" aria-label="选择维度"></select><span class="count" id="count"></span>
+<div class="sample heading"><b>编号</b><b>原条件与试验</b><span>预期</span><span>Kimi A → B</span><span>Qwen A → B</span></div><div id="cases"></div>
+<p class="muted">绿色代表符合预期，橙色代表偏离预期。标签以结构化 decision 字段为准。理由与标签冲突时，保留原值供人工复核。</p></section>
+<section><div class="kicker">04　试验边界</div><h2>怎样理解这些结果</h2>
+<ul><li>原样本来自 7 道任务的 10 条评分条件，用于设计 B。新样本的 5 条条件来自另外 2 道任务，首次使用这两道任务做本轮提示词对照。每个条件构造一对合成交付片段。每个版本各判一次。</li>
+<li>Kimi 使用 kimi-k3.1-pro，推理强度 high。Qwen 使用 qwen-plus，关闭思考，温度 0。配置不同，样本有限，结果只描述本次运行。</li>
+<li>预设口径可能影响结果。H10 按两位小数核对，H17 接受统一注明数据源，N05 接受单位可精确换算的表达，N08 要求所有已用示例各自准确。折叠行展示完整判断口径。</li>
+<li>没有更改正式评分或重跑 Agent。模型未看到预设标签、核查行或其他 Judge 的结论。文件编号从 0 起，行号从 1 起。</li>
+<li>16 次上下文诊断和 H12 的 2 次补测为观察结果后增加的探索性对照，未纳入主表。新样本每个维度只有一对，不足以估计该维度的一般错误率。</li></ul>
+<details><summary>查看 B 新增的英文指令</summary><pre id="guide"></pre></details>
+<details><summary>查看 A 的完整系统提示词</summary><pre id="base"></pre></details></section>
+<script>
+const data=/*PAYLOAD*/;
+const by=id=>document.getElementById(id), E=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const models=['kimi','qwen'], names={kimi:'Kimi',qwen:'Qwen'}, splits={dev:'原样本',holdout:'新样本'},ctx=data.context.variants.A;
+const tag=(d,e)=>'<span class="tag '+(e?(d===e?'good':'bad'):'')+'">'+E(d)+'</span>';
+const tr=xs=>'<tr>'+xs.map(c=>'<td>'+c+'</td>').join('')+'</tr>';
+for(const k of Object.keys(splits))for(const m of models){
+ const v=data.splits[k].models[m],{A:a,B:b}=v.metrics;
+ const ab=(f,n=a.total)=>a[f]+' → '+b[f]+' / '+n;
+ const diff=(100*(b.usage.total_tokens/a.usage.total_tokens-1));
+ by('metrics').innerHTML+=tr([splits[k],names[m],'<b>'+ab('hits')+'</b>',ab('pairs',a.total/2),v.delta.fixed.length+' / '+v.delta.regressed.length,ab('anchors'),(diff>0?'+':'')+diff.toFixed(1)+'%']);
+}
+by('findings').innerHTML=models.map(m=>{let html='<div><h3>'+names[m]+'</h3>';for(const k of Object.keys(splits)){
+ const v=data.splits[k].models[m],d=v.delta,a=v.metrics.A,b=v.metrics.B;
+ html+='<p><b>'+splits[k]+'</b>　误放 '+a.false_pass.length+' → '+b.false_pass.length+'，误拒 '+a.false_fail.length+' → '+b.false_fail.length+'</p>';
+ for(const [key,label] of [['fixed','修复'],['regressed','退步'],['persistent','仍有偏差']]) if(d[key].length)html+='<p>'+label+'　'+d[key].map(x=>'<button data-go="'+x+'">'+x+'</button>').join('')+'</p>';
+ }return html+'</div>'}).join('');
+const rep=data.repeat.variants,orig=data.splits.dev.models.kimi.variants;
+by('repeat').innerHTML='Kimi 首轮 A → B　'+tag(orig.A.H12.decision,'FAIL')+' → '+tag(orig.B.H12.decision,'FAIL')+'。单独补测先跑 B 再跑 A，按 A → B 列出结果　'+tag(rep.A.H12.decision,'FAIL')+' → '+tag(rep.B.H12.decision,'FAIL')+'。';
+by('reasons').innerHTML=['A','B'].map(v=>'<p>'+v+'　'+E(rep[v].H12.reason)+'</p>').join('');
+const contexts={full:'原题和组说明',task:'仅原题',group:'仅组说明',neither:'两者都去掉'};
+for(const [key,label] of Object.entries(contexts)){
+ let row=[label],desc='<h3>'+label+'</h3>';
+ for(const k of ['N09','N10','N03','N04']){
+   const v=ctx[key+'-'+k],s=data.splits.holdout.samples.find(s=>s.id===k);
+   row.push(tag(v.decision,s.expected));desc+='<p>'+k+' '+tag(v.decision,s.expected)+' '+E(v.reason)+'</p>';
+ }
+ by('context').innerHTML+=tr(row);by('ctxRows').innerHTML+=desc;
+}
+by('interpret').innerHTML='<p><b>N09 与 N10</b>　原题需要 9 个字段，当前条件只核对其中 5 个。N09 的 5 项齐全。对照可检验多余背景是否会引入额外扣分。N10 刻意漏掉一条记录的邮编，防止把简单放宽要求当作改进。</p><p><b>N03 与 N04</b>　考查的是否定条件。先按编号找到当前班次的状态，再判断该事件是否被列为监测降级。检查理由是否和最终判定一致。</p>';
+by('base').textContent=data.base;by('guide').textContent=data.guide;
+let split='holdout';
+function selectSplit(k){
+ split=k; const group=data.splits[split];
+ for(const key in splits)by(key).classList.toggle('on',key===k);
+ by('filter').value='all';by('dim').innerHTML='<option value="">全部维度</option>';by('dims').innerHTML='';
+ for(const dim of Object.keys(group.models.kimi.metrics.A.dimensions)){
+   const ids=group.samples.filter(s=>s.dimension===dim).map(s=>s.id);
+   by('dims').innerHTML+=tr([E(dim),...models.map(m=>['A','B'].map(v=>group.models[m].metrics[v].dimensions[dim][0]).join(' → ')+' / '+ids.length),ids.join(' · ')]);
+   by('dim').innerHTML+='<option>'+E(dim)+'</option>';
+ }
+ render();
+}
+function render(){
+ const group=data.splits[split],filter=by('filter').value,dim=by('dim').value;let count=0,html='';
+ for(const s of group.samples){
+ const k=s.id,p=s.request,exp=s.expected, get=(m,v)=>group.models[m].variants[v][k];
+ const status=f=>models.some(m=>group.models[m].delta[f].includes(k));
+ if((dim&&dim!==s.dimension)||!({all:true,fix:status('fixed'),loss:status('regressed'),stuck:status('persistent'),diff:get('kimi','B').decision!==get('qwen','B').decision})[filter])continue;
+ count++;
+ html+='<details id="'+k+'"><summary class="sample"><b>'+k+'</b><div>'+E(s.name)+'<div class="muted">'+s.criterion+'</div></div><span>'+tag(exp)+'</span>'+models.map(m=>'<span>'+tag(get(m,'A').decision,exp)+' → '+tag(get(m,'B').decision,exp)+'</span>').join('')+'</summary><article>';
+ html+='<b>单项要求</b>　'+E(p.item.text)+'<p><b>组说明</b>　'+E(p.group.question)+'</p><p><b>预设口径</b>　'+E(s.rule)+'</p><details><summary>原始题面</summary><pre>'+E(p.task.prompt)+'</pre></details>';
+ html+=Object.entries(p.docs).map(([n,body],i)=>'<b>'+E(n)+'</b><pre>'+E(body.split('\n').map((l,j)=>i+':'+(j+1)+' | '+l).join('\n'))+'</pre>').join('');
+ html+='<p>预设核查行　'+s.anchors.join('、')+'</p><div class="grid">';
+ for(const m of models)for(const v of ['A','B']){
+   const a=get(m,v),refs=(a.evidence||[]).map(e=>Object.keys(p.docs).indexOf(e.file)+':'+e.line_start).join('、');
+   html+='<div><b>'+names[m]+' · '+v+'</b>　'+tag(a.decision,exp)+'<p>'+E(a.reason)+'</p><span class="ref">引用 '+(refs||'无')+'　·　'+a.usage.total_tokens+' tokens</span></div>';
+ }
+ html+='</div></article></details>';
+ }
+ by('cases').innerHTML=html||'<p class="muted">当前筛选下没有样本。</p>';by('count').textContent=count+' 条';
+}
+for(const key in splits)by(key).onclick=()=>selectSplit(key);
+by('filter').onchange=by('dim').onchange=render;
+document.querySelectorAll('[data-go]').forEach(btn=>btn.onclick=()=>{const id=btn.dataset.go;selectSplit(id.startsWith('N')?'holdout':'dev');by(id).open=true;by(id).scrollIntoView({block:'start'})});
+selectSplit(split);
+</script></body></html>
