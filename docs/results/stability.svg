@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="324" viewBox="0 0 1100 324" role="img" aria-labelledby="title desc">
+<title id="title">同一副本的两轮判定</title>
+<desc id="desc">DeepSeek 有 3 份两轮均偏离，Kimi 有 3 份，Qwen 有 19 份。</desc>
+<rect x="0" y="0" width="1100" height="324" rx="0" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<text x="24" y="35" font-size="22" font-weight="700" text-anchor="start" fill="#172638">同一副本的两轮判定</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#526475">每位 Judge 重复评审相同的 61 份完整副本。两轮一致包含两轮均符合和两轮均偏离。</text>
+<rect x="24" y="82" width="1052" height="222" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="44" y="115" font-size="16" font-weight="700" text-anchor="start" fill="#172638">Judge</text>
+<text x="152" y="115" font-size="16" font-weight="700" text-anchor="start" fill="#172638">61 份副本的判定分布</text>
+<text x="650" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#00746c">两轮均符合</text>
+<text x="776" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#b55035">两轮均偏离</text>
+<text x="882" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#627488">两轮改判</text>
+<text x="995" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#172638">两轮一致率</text>
+<rect x="44" y="129" width="1009" height="1" rx="0" fill="#dce4eb"/>
+<text x="44" y="168" font-size="16" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="152" y="151" width="369.67" height="24" rx="0" fill="#00746c"/>
+<text x="650" y="169" font-size="18" font-weight="600" text-anchor="middle" fill="#00746c">55</text>
+<rect x="521.67" y="151" width="20.16" height="24" rx="0" fill="#b55035"/>
+<text x="776" y="169" font-size="18" font-weight="600" text-anchor="middle" fill="#b55035">3</text>
+<rect x="541.84" y="151" width="20.16" height="24" rx="0" fill="#627488"/>
+<text x="882" y="169" font-size="18" font-weight="600" text-anchor="middle" fill="#627488">3</text>
+<text x="995" y="169" font-size="18" font-weight="700" text-anchor="middle" fill="#172638">95.1%</text>
+<text x="44" y="221" font-size="16" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="152" y="204" width="383.11" height="24" rx="0" fill="#00746c"/>
+<text x="650" y="222" font-size="18" font-weight="600" text-anchor="middle" fill="#00746c">57</text>
+<rect x="535.11" y="204" width="20.16" height="24" rx="0" fill="#b55035"/>
+<text x="776" y="222" font-size="18" font-weight="600" text-anchor="middle" fill="#b55035">3</text>
+<rect x="555.28" y="204" width="6.72" height="24" rx="0" fill="#627488"/>
+<text x="882" y="222" font-size="18" font-weight="600" text-anchor="middle" fill="#627488">1</text>
+<text x="995" y="222" font-size="18" font-weight="700" text-anchor="middle" fill="#172638">98.4%</text>
+<text x="44" y="274" font-size="16" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="152" y="257" width="255.41" height="24" rx="0" fill="#00746c"/>
+<text x="650" y="275" font-size="18" font-weight="600" text-anchor="middle" fill="#00746c">38</text>
+<rect x="407.41" y="257" width="127.7" height="24" rx="0" fill="#b55035"/>
+<text x="776" y="275" font-size="18" font-weight="600" text-anchor="middle" fill="#b55035">19</text>
+<rect x="535.11" y="257" width="26.89" height="24" rx="0" fill="#627488"/>
+<text x="882" y="275" font-size="18" font-weight="600" text-anchor="middle" fill="#627488">4</text>
+<text x="995" y="275" font-size="18" font-weight="700" text-anchor="middle" fill="#172638">93.4%</text>
+</g>
+</svg>

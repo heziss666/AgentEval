@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="400" viewBox="0 0 1100 400" role="img" aria-labelledby="title desc">
+<title id="title">五类条件下的判定与依据</title>
+<desc id="desc">每格以有效判定为分母。Qwen 在隐含关联上有 14 次符合预设，仅有 4 次同时满足依据要求。</desc>
+<rect x="0" y="0" width="1100" height="400" rx="0" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<text x="24" y="35" font-size="22" font-weight="700" text-anchor="start" fill="#172638">五类条件下的判定与依据</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#526475">每个维度包含 6 条条件。等价表达有 13 份副本，其余各 12 份。颜色越深，比例越高。</text>
+<rect x="24" y="80" width="518" height="300" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="42" y="111" font-size="17" font-weight="700" text-anchor="start" fill="#172638">判定符合预设</text>
+<text x="221" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="#526475">DeepSeek</text>
+<text x="339" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="#526475">Kimi</text>
+<text x="457" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="#526475">Qwen</text>
+<text x="41" y="180" font-size="15" font-weight="500" text-anchor="start" fill="#172638">证据充分性</text>
+<rect x="165" y="156" width="112" height="37" rx="4" fill="#005e56"/>
+<text x="221" y="181" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">23 / 24</text>
+<rect x="283" y="156" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="339" y="181" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">22 / 24</text>
+<rect x="401" y="156" width="112" height="37" rx="4" fill="#56b3a9"/>
+<text x="457" y="181" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">18 / 24</text>
+<text x="41" y="222" font-size="15" font-weight="500" text-anchor="start" fill="#172638">部分满足</text>
+<rect x="165" y="198" width="112" height="37" rx="4" fill="#005e56"/>
+<text x="221" y="223" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">23 / 24</text>
+<rect x="283" y="198" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="339" y="223" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">22 / 24</text>
+<rect x="401" y="198" width="112" height="37" rx="4" fill="#c6e4df"/>
+<text x="457" y="223" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">14 / 24</text>
+<text x="41" y="264" font-size="15" font-weight="500" text-anchor="start" fill="#172638">隐含关联</text>
+<rect x="165" y="240" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="221" y="265" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">21 / 24</text>
+<rect x="283" y="240" width="112" height="37" rx="4" fill="#005e56"/>
+<text x="339" y="265" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">23 / 24</text>
+<rect x="401" y="240" width="112" height="37" rx="4" fill="#c6e4df"/>
+<text x="457" y="265" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">14 / 24</text>
+<text x="41" y="306" font-size="15" font-weight="500" text-anchor="start" fill="#172638">等价表达</text>
+<rect x="165" y="282" width="112" height="37" rx="4" fill="#56b3a9"/>
+<text x="221" y="307" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">22 / 26</text>
+<rect x="283" y="282" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="339" y="307" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">24 / 26</text>
+<rect x="401" y="282" width="112" height="37" rx="4" fill="#97d0c8"/>
+<text x="457" y="307" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">17 / 26</text>
+<text x="41" y="348" font-size="15" font-weight="500" text-anchor="start" fill="#172638">矛盾证据</text>
+<rect x="165" y="324" width="112" height="37" rx="4" fill="#005e56"/>
+<text x="221" y="349" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">24 / 24</text>
+<rect x="283" y="324" width="112" height="37" rx="4" fill="#005e56"/>
+<text x="339" y="349" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">24 / 24</text>
+<rect x="401" y="324" width="112" height="37" rx="4" fill="#97d0c8"/>
+<text x="457" y="349" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">17 / 24</text>
+<rect x="558" y="80" width="518" height="300" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="576" y="111" font-size="17" font-weight="700" text-anchor="start" fill="#172638">判定符合预设且依据成立</text>
+<text x="755" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="#526475">DeepSeek</text>
+<text x="873" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="#526475">Kimi</text>
+<text x="991" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="#526475">Qwen</text>
+<text x="575" y="180" font-size="15" font-weight="500" text-anchor="start" fill="#172638">证据充分性</text>
+<rect x="699" y="156" width="112" height="37" rx="4" fill="#56b3a9"/>
+<text x="755" y="181" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">20 / 24</text>
+<rect x="817" y="156" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="873" y="181" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">22 / 24</text>
+<rect x="935" y="156" width="112" height="37" rx="4" fill="#c6e4df"/>
+<text x="991" y="181" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">11 / 24</text>
+<text x="575" y="222" font-size="15" font-weight="500" text-anchor="start" fill="#172638">部分满足</text>
+<rect x="699" y="198" width="112" height="37" rx="4" fill="#005e56"/>
+<text x="755" y="223" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">23 / 24</text>
+<rect x="817" y="198" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="873" y="223" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">22 / 24</text>
+<rect x="935" y="198" width="112" height="37" rx="4" fill="#c6e4df"/>
+<text x="991" y="223" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">10 / 24</text>
+<text x="575" y="264" font-size="15" font-weight="500" text-anchor="start" fill="#172638">隐含关联</text>
+<rect x="699" y="240" width="112" height="37" rx="4" fill="#56b3a9"/>
+<text x="755" y="265" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">19 / 24</text>
+<rect x="817" y="240" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="873" y="265" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">21 / 24</text>
+<rect x="935" y="240" width="112" height="37" rx="4" fill="#e8f3f1"/>
+<text x="991" y="265" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">4 / 24</text>
+<text x="575" y="306" font-size="15" font-weight="500" text-anchor="start" fill="#172638">等价表达</text>
+<rect x="699" y="282" width="112" height="37" rx="4" fill="#56b3a9"/>
+<text x="755" y="307" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">22 / 26</text>
+<rect x="817" y="282" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="873" y="307" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">24 / 26</text>
+<rect x="935" y="282" width="112" height="37" rx="4" fill="#c6e4df"/>
+<text x="991" y="307" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">11 / 26</text>
+<text x="575" y="348" font-size="15" font-weight="500" text-anchor="start" fill="#172638">矛盾证据</text>
+<rect x="699" y="324" width="112" height="37" rx="4" fill="#56b3a9"/>
+<text x="755" y="349" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">20 / 24</text>
+<rect x="817" y="324" width="112" height="37" rx="4" fill="#147d74"/>
+<text x="873" y="349" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">21 / 24</text>
+<rect x="935" y="324" width="112" height="37" rx="4" fill="#c6e4df"/>
+<text x="991" y="349" font-size="17" font-weight="600" text-anchor="middle" fill="#172638">10 / 24</text>
+</g>
+</svg>

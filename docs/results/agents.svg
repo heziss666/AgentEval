@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="356" viewBox="0 0 1100 356" role="img" aria-labelledby="title desc">
+<title id="title">两位 Agent 在相同 8 道 Main 上的表现</title>
+<desc id="desc">在三种评分配置下，DSH 的原子条件通过率和任务均分均高于 Codex。</desc>
+<rect x="0" y="0" width="1100" height="356" rx="0" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<text x="24" y="35" font-size="22" font-weight="700" text-anchor="start" fill="#172638">两位 Agent 在相同 8 道 Main 上的表现</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#526475">左图汇总 255 条原子条件，右图先按组权重计分，再对 8 道题等权平均。</text>
+<rect x="860" y="24" width="16" height="13" rx="2" fill="#627488"/>
+<text x="883" y="36" font-size="15" font-weight="500" text-anchor="start" fill="#172638">Codex</text>
+<rect x="985" y="24" width="16" height="13" rx="2" fill="#00746c"/>
+<text x="1008" y="36" font-size="15" font-weight="500" text-anchor="start" fill="#172638">DSH</text>
+<rect x="24" y="78" width="518" height="260" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="43" y="107" font-size="17" font-weight="700" text-anchor="start" fill="#172638">原子条件通过率</text>
+<rect x="135" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="135" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">0%</text>
+<rect x="215.75" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="215.75" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">25%</text>
+<rect x="296.5" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="296.5" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">50%</text>
+<rect x="377.25" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="377.25" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">75%</text>
+<rect x="458" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="458" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">100%</text>
+<text x="41" y="153" font-size="15" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="135" y="129" width="157.07" height="16" rx="2" fill="#627488"/>
+<text x="298.07" y="142" font-size="14" font-weight="600" text-anchor="start" fill="#405369">48.6%</text>
+<rect x="135" y="151" width="241.93" height="16" rx="2" fill="#00746c"/>
+<text x="382.93" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">74.9%</text>
+<text x="41" y="213" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="135" y="189" width="164.67" height="16" rx="2" fill="#627488"/>
+<text x="305.67" y="202" font-size="14" font-weight="600" text-anchor="start" fill="#405369">51.0%</text>
+<rect x="135" y="211" width="239.4" height="16" rx="2" fill="#00746c"/>
+<text x="380.4" y="224" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">74.1%</text>
+<text x="41" y="273" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="135" y="249" width="173.53" height="16" rx="2" fill="#627488"/>
+<text x="314.53" y="262" font-size="14" font-weight="600" text-anchor="start" fill="#405369">53.7%</text>
+<rect x="135" y="271" width="252.07" height="16" rx="2" fill="#00746c"/>
+<text x="393.07" y="284" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">78.0%</text>
+<rect x="558" y="78" width="518" height="260" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="577" y="107" font-size="17" font-weight="700" text-anchor="start" fill="#172638">任务均分（百分制）</text>
+<rect x="669" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="669" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">0</text>
+<rect x="749.75" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="749.75" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">25</text>
+<rect x="830.5" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="830.5" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">50</text>
+<rect x="911.25" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="911.25" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">75</text>
+<rect x="992" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="992" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">100</text>
+<text x="575" y="153" font-size="15" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="669" y="129" width="74.68" height="16" rx="2" fill="#627488"/>
+<text x="749.68" y="142" font-size="14" font-weight="600" text-anchor="start" fill="#405369">23.12</text>
+<rect x="669" y="151" width="161.45" height="16" rx="2" fill="#00746c"/>
+<text x="836.45" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">49.98</text>
+<text x="575" y="213" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="669" y="189" width="79.52" height="16" rx="2" fill="#627488"/>
+<text x="754.52" y="202" font-size="14" font-weight="600" text-anchor="start" fill="#405369">24.62</text>
+<rect x="669" y="211" width="151.37" height="16" rx="2" fill="#00746c"/>
+<text x="826.37" y="224" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">46.86</text>
+<text x="575" y="273" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="669" y="249" width="93.4" height="16" rx="2" fill="#627488"/>
+<text x="768.4" y="262" font-size="14" font-weight="600" text-anchor="start" fill="#405369">28.92</text>
+<rect x="669" y="271" width="196.05" height="16" rx="2" fill="#00746c"/>
+<text x="871.05" y="284" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">60.70</text>
+</g>
+</svg>

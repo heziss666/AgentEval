@@ -1,39 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 334" width="1040" height="334" role="img" aria-labelledby="title desc">
-<title id="title">三位评委的判定和判断依据</title>
-<desc id="desc">横条深色部分表示判定符合参考且依据成立，浅色部分表示判定符合但依据存在问题或待核实。所有条形均从零开始。</desc>
-<rect width="1040" height="334" rx="16" fill="#f6f9fc"/>
-<g font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#162d45">
-<text x="36" y="44" font-weight="700" font-size="23">判定符合参考，依据也成立吗？</text>
-<rect x="549" y="30" width="14" height="14" rx="3" fill="#087c70"/><text x="572" y="43" font-size="16">符合且依据成立</text>
-<rect x="749" y="30" width="14" height="14" rx="3" fill="#9bbae2"/><text x="772" y="43" font-size="16">符合但依据有问题或存疑</text>
-<g fill="#51677c" font-size="16">
-<text x="36" y="91">评委</text><text x="225" y="91">占该评委全部有效判词的比例</text>
-<text x="816" y="91" text-anchor="end">符合参考</text><text x="997" y="91" text-anchor="end">符合且依据成立</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="632" viewBox="0 0 1100 632" role="img" aria-labelledby="title desc">
+<title id="title">不同审查范围下的 Judge 表现</title>
+<desc id="desc">同一来源内比较两个指标。依据要求对三家的影响不同，缩小到人工初判子集时相对次序也有变化。</desc>
+<rect x="0" y="0" width="1100" height="632" rx="0" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<text x="24" y="35" font-size="22" font-weight="700" text-anchor="start" fill="#172638">不同审查范围下的 Judge 表现</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#526475">两项指标使用相同分母。右下仅保留有人工初判且三家首轮判定齐全的原件，已包含在全部样本中。</text>
+<rect x="756" y="22" width="16" height="13" rx="2" fill="#627488"/>
+<text x="779" y="34" font-size="15" font-weight="500" text-anchor="start" fill="#172638">符合参考</text>
+<rect x="891" y="22" width="16" height="13" rx="2" fill="#00746c"/>
+<text x="914" y="34" font-size="15" font-weight="500" text-anchor="start" fill="#172638">符合且依据成立</text>
+<rect x="24" y="78" width="518" height="260" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="43" y="107" font-size="17" font-weight="700" text-anchor="start" fill="#172638">原始交付  ·  447 条判词</text>
+<rect x="135" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="135" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">0%</text>
+<rect x="215.75" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="215.75" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">25%</text>
+<rect x="296.5" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="296.5" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">50%</text>
+<rect x="377.25" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="377.25" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">75%</text>
+<rect x="458" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="458" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">100%</text>
+<text x="41" y="153" font-size="15" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="135" y="129" width="301.47" height="16" rx="2" fill="#627488"/>
+<text x="442.47" y="142" font-size="14" font-weight="600" text-anchor="start" fill="#405369">93.3%</text>
+<rect x="135" y="151" width="282.09" height="16" rx="2" fill="#00746c"/>
+<text x="423.09" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">87.3%</text>
+<text x="41" y="213" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="135" y="189" width="284.24" height="16" rx="2" fill="#627488"/>
+<text x="425.24" y="202" font-size="14" font-weight="600" text-anchor="start" fill="#405369">88.0%</text>
+<rect x="135" y="211" width="277.78" height="16" rx="2" fill="#00746c"/>
+<text x="418.78" y="224" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">86.0%</text>
+<text x="41" y="273" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="135" y="249" width="230.71" height="16" rx="2" fill="#627488"/>
+<text x="371.71" y="262" font-size="14" font-weight="600" text-anchor="start" fill="#405369">71.4%</text>
+<rect x="135" y="271" width="166.99" height="16" rx="2" fill="#00746c"/>
+<text x="307.99" y="284" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">51.7%</text>
+<rect x="558" y="78" width="518" height="260" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="577" y="107" font-size="17" font-weight="700" text-anchor="start" fill="#172638">实验副本  ·  366 条判词</text>
+<rect x="669" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="669" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">0%</text>
+<rect x="749.75" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="749.75" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">25%</text>
+<rect x="830.5" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="830.5" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">50%</text>
+<rect x="911.25" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="911.25" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">75%</text>
+<rect x="992" y="124" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="992" y="322" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">100%</text>
+<text x="575" y="153" font-size="15" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="669" y="129" width="299.17" height="16" rx="2" fill="#627488"/>
+<text x="974.17" y="142" font-size="14" font-weight="600" text-anchor="start" fill="#405369">92.6%</text>
+<rect x="669" y="151" width="275.34" height="16" rx="2" fill="#00746c"/>
+<text x="950.34" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">85.2%</text>
+<text x="575" y="213" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="669" y="189" width="304.47" height="16" rx="2" fill="#627488"/>
+<text x="979.47" y="202" font-size="14" font-weight="600" text-anchor="start" fill="#405369">94.3%</text>
+<rect x="669" y="211" width="291.23" height="16" rx="2" fill="#00746c"/>
+<text x="966.23" y="224" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">90.2%</text>
+<text x="575" y="273" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="669" y="249" width="211.8" height="16" rx="2" fill="#627488"/>
+<text x="886.8" y="262" font-size="14" font-weight="600" text-anchor="start" fill="#405369">65.6%</text>
+<rect x="669" y="271" width="121.79" height="16" rx="2" fill="#00746c"/>
+<text x="796.79" y="284" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">37.7%</text>
+<rect x="24" y="354" width="518" height="260" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="43" y="383" font-size="17" font-weight="700" text-anchor="start" fill="#172638">全部样本  ·  813 条判词</text>
+<rect x="135" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="135" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">0%</text>
+<rect x="215.75" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="215.75" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">25%</text>
+<rect x="296.5" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="296.5" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">50%</text>
+<rect x="377.25" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="377.25" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">75%</text>
+<rect x="458" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="458" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">100%</text>
+<text x="41" y="429" font-size="15" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="135" y="405" width="300.44" height="16" rx="2" fill="#627488"/>
+<text x="441.44" y="418" font-size="14" font-weight="600" text-anchor="start" fill="#405369">93.0%</text>
+<rect x="135" y="427" width="279.06" height="16" rx="2" fill="#00746c"/>
+<text x="420.06" y="440" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">86.4%</text>
+<text x="41" y="489" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="135" y="465" width="293.31" height="16" rx="2" fill="#627488"/>
+<text x="434.31" y="478" font-size="14" font-weight="600" text-anchor="start" fill="#405369">90.8%</text>
+<rect x="135" y="487" width="283.81" height="16" rx="2" fill="#00746c"/>
+<text x="424.81" y="500" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">87.9%</text>
+<text x="41" y="549" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="135" y="525" width="222.14" height="16" rx="2" fill="#627488"/>
+<text x="363.14" y="538" font-size="14" font-weight="600" text-anchor="start" fill="#405369">68.8%</text>
+<rect x="135" y="547" width="146.49" height="16" rx="2" fill="#00746c"/>
+<text x="287.49" y="560" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">45.4%</text>
+<rect x="558" y="354" width="518" height="260" rx="10" fill="#f7f9fb" stroke="#dce4eb"/>
+<text x="577" y="383" font-size="17" font-weight="700" text-anchor="start" fill="#172638">人工初判原件  ·  82 项 × 3 位 Judge</text>
+<rect x="669" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="669" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">0%</text>
+<rect x="749.75" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="749.75" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">25%</text>
+<rect x="830.5" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="830.5" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">50%</text>
+<rect x="911.25" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="911.25" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">75%</text>
+<rect x="992" y="400" width="1" height="177" rx="0" fill="#dce4eb"/>
+<text x="992" y="598" font-size="13" font-weight="400" text-anchor="middle" fill="#526475">100%</text>
+<text x="575" y="429" font-size="15" font-weight="600" text-anchor="start" fill="#172638">DeepSeek</text>
+<rect x="669" y="405" width="307.24" height="16" rx="2" fill="#627488"/>
+<text x="982.24" y="418" font-size="14" font-weight="600" text-anchor="start" fill="#405369">95.1%</text>
+<rect x="669" y="427" width="295.43" height="16" rx="2" fill="#00746c"/>
+<text x="970.43" y="440" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">91.5%</text>
+<text x="575" y="489" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Kimi</text>
+<rect x="669" y="465" width="295.43" height="16" rx="2" fill="#627488"/>
+<text x="970.43" y="478" font-size="14" font-weight="600" text-anchor="start" fill="#405369">91.5%</text>
+<rect x="669" y="487" width="287.55" height="16" rx="2" fill="#00746c"/>
+<text x="962.55" y="500" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">89.0%</text>
+<text x="575" y="549" font-size="15" font-weight="600" text-anchor="start" fill="#172638">Qwen</text>
+<rect x="669" y="525" width="228.46" height="16" rx="2" fill="#627488"/>
+<text x="903.46" y="538" font-size="14" font-weight="600" text-anchor="start" fill="#405369">70.7%</text>
+<rect x="669" y="547" width="165.44" height="16" rx="2" fill="#00746c"/>
+<text x="840.44" y="560" font-size="14" font-weight="600" text-anchor="start" fill="#00675e">51.2%</text>
 </g>
-<path d="M36 106H1002 M36 273H1002" stroke="#d4dee9"/>
-<g transform="translate(0 138)" font-size="19" font-weight="600">
-<text x="36" y="6">DeepSeek V4 Pro</text>
-<rect x="225" y="-11" width="450" height="22" fill="#e4ebf2"/>
-<rect x="225" y="-11" width="418.57" height="22" fill="#9bbae2"/>
-<rect x="225" y="-11" width="388.79" height="22" fill="#087c70"/>
-<text x="816" y="6" text-anchor="end">93.0%</text>
-<text x="997" y="6" text-anchor="end" fill="#00665d">86.4%</text>
-</g>
-<g transform="translate(0 192)" font-size="19" font-weight="600">
-<text x="36" y="6">Kimi K3.1 Pro</text>
-<rect x="225" y="-11" width="450" height="22" fill="#e4ebf2"/>
-<rect x="225" y="-11" width="408.64" height="22" fill="#9bbae2"/>
-<rect x="225" y="-11" width="395.40" height="22" fill="#087c70"/>
-<text x="816" y="6" text-anchor="end">90.8%</text>
-<text x="997" y="6" text-anchor="end" fill="#00665d">87.9%</text>
-</g>
-<g transform="translate(0 246)" font-size="19" font-weight="600">
-<text x="36" y="6">Qwen Plus</text>
-<rect x="225" y="-11" width="450" height="22" fill="#e4ebf2"/>
-<rect x="225" y="-11" width="309.48" height="22" fill="#9bbae2"/>
-<rect x="225" y="-11" width="204.09" height="22" fill="#087c70"/>
-<text x="816" y="6" text-anchor="end">68.8%</text>
-<text x="997" y="6" text-anchor="end" fill="#00665d">45.4%</text>
-</g>
-<text x="36" y="309" fill="#51677c" font-size="16">17 道题抽查 109 条评分条件　 ·　 DeepSeek 和 Kimi 各 272 条判词，Qwen 269 条　 ·　 含原件和实验副本</text>
-</g></svg>
+</svg>
