@@ -127,6 +127,18 @@ Qwen 的交付成绩包含 54 项独立补评，其中前 9 题占 41 项，后 
 | 单轮整组全对率 | 所有版本在该轮均符合预设的条件数 | 每轮 30 条条件 |
 | 双轮整组全对率 | 所有版本在两轮均符合预设的条件数 | 30 条条件 |
 
+### 3.4 评委推理配置
+
+| Judge | 推理参数 | 温度 |
+| --- | --- | --- |
+| [DeepSeek V4 Pro](../agenteval/deepseek_judge.py) | `thinking.type=enabled`，`reasoning_effort=high` | 未指定 |
+| [Kimi K3.1 Pro](../agenteval/kimi_judge.py) | `reasoning_effort=high` | 未指定 |
+| [Qwen Plus](../agenteval/qwen_judge.py) | `enable_thinking=false` | 0 |
+
+三位评委统一使用 [JSON Object 输出](../agenteval/line_api.py)，便于逐项解析判定、理由和证据位置。百炼的 `qwen-plus` 仅在非思考模式下支持这种输出格式，因此本次关闭了 Qwen 的思考模式。[百炼结构化输出说明](https://help.aliyun.com/zh/model-studio/qwen-structured-output)
+
+**实验结论仅适用于本次样本和上述配置。** 三家的推理设置不同，无法据此给模型本身排名。实验未对照 Qwen 开启和关闭思考时的表现，因此也无法把分差归因于思考模式。
+
 ## 4. 实验结果
 
 ### 4.1 Agent 在相同任务上的交付表现

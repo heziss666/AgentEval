@@ -10,6 +10,8 @@ AgentEval 让 Codex 和 DeepSeek Harness（DSH）分别完成银行对账、采�
 
 在 DeepSeek、Kimi 和 Qwen 共同评完的 8 道 Main 中，三家在同样的 **7 道题**上给了 DSH 更高分。按覆盖全部 17 题的 Qwen 评分，Codex 均分为 **41.45**，DSH 为 **62.66**。
 
+> **实验结论仅适用于本次样本和配置。** DeepSeek V4 Pro 和 Kimi K3.1 Pro 的推理强度均为 `high`。为统一使用 JSON Object 输出，Qwen Plus 按[百炼接口要求](https://help.aliyun.com/zh/model-studio/qwen-structured-output)关闭思考模式，温度设为 0。[查看推理配置](docs/analysis.md#34-评委推理配置)
+
 ## 从一笔预备费看评分分歧
 
 要求是先打九五折，再按折后设备价预留 10%。两份交付都算对了折扣，分歧出在**用哪个金额算这 10%**。
